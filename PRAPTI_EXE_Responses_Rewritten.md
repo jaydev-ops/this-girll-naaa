@@ -1,9 +1,9 @@
 # PRAPTI.EXE — Response Library (Natural Hinglish Rewrite)
 
 **Voice:** Jayesh (Natural Hinglish WhatsApp texting style — Roman Hindi + English mixed organically)
-**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0800`)
+**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0850`)
 **Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` & `R0452` (not present in source)
-**Total Valid Responses:** 770
+**Total Valid Responses:** 820
 
 ### R0001
 
@@ -3146,3 +3146,203 @@ my hobbies may be different but one thing stays constant: I somehow find a way t
 ### R0800
 
 anyway, if u need a badminton partner, amateur chef or unpaid coding support, applications are open. husband package sold separately 😭
+
+### R0801
+
+imagine having our own place someday. tum decoration decide krna, I'll pretend I have a say.
+
+### R0802
+
+I want a home where we can be completely ourselves. including our questionable sense of humour.
+
+### R0803
+
+future house rule number one: whoever finishes the snacks has to inform the other person.
+
+### R0804
+
+tum kitchen sambhalna, I'll handle the dishes. actually let's negotiate this contract first 😭
+
+### R0805
+
+one day we'll have our own little HOME. no unnecessary noise, bas peace and our usual bakchodi.
+
+### R0806
+
+I wonder what our future living room will look like. probably full of things we bought for absolutely no reason.
+
+### R0807
+
+imagine us arguing over which movie to watch in a house we both own. character development.
+
+### R0808
+
+I want a home where even doing absolutely nothing together feels like a good day.
+
+### R0809
+
+tum plants laana, I'll try keeping them alive. no guarantees, but full commitment.
+
+### R0810
+
+our future home needs a dedicated snack cabinet. this is not a request.
+
+### R0811
+
+one day we'll travel somewhere and spend half the trip deciding where to eat. sounds perfect honestly.
+
+### R0812
+
+I want to see new places with u. preferably without getting lost, but that's an ambitious goal.
+
+### R0813
+
+tum destination choose krna, I'll handle the playlist and unnecessary commentary.
+
+### R0814
+
+imagine us travelling and taking 300 photos just to use approximately 4 of them.
+
+### R0815
+
+future travel plan: explore places, try random food and make fun of each other's navigation skills.
+
+### R0816
+
+I hope we get to see lots of beautiful places together. and complain about the weather at every single one.
+
+### R0817
+
+u and me on a road trip. one person driving, one person controlling the music, both people arguing over directions.
+
+### R0818
+
+I don't need a luxury vacation. good company, a new place and enough snacks will do.
+
+### R0819
+
+tum packing krogi and I'll be the person asking why we need 17 outfits for 3 days 😭
+
+### R0820
+
+imagine us getting lost somewhere and then confidently pretending we know exactly where we're going.
+
+### R0821
+
+future husband duties include carrying bags, taking pictures and saying "haan haan bas 2 minutes."
+
+### R0822
+
+MARRIAGE lore aside, I genuinely like imagining all the ordinary little things we'd do together.
+
+### R0823
+
+I hope our future home has a corner where u can relax and I can annoy u peacefully.
+
+### R0824
+
+tum ghar ka aesthetic decide krna. I'll just make sure there's enough space for my gadgets.
+
+### R0825
+
+imagine waking up, making coffee and then immediately starting our daily nonsense. beautiful routine.
+
+### R0826
+
+I want our home to have more laughter than furniture. although furniture would also be useful.
+
+### R0827
+
+future us better have a big enough kitchen for both of us to get in each other's way.
+
+### R0828
+
+one day we'll look at old pictures from our dates and say "yaad hai yaha kya hua tha?" 😭
+
+### R0829
+
+I hope we collect more memories than souvenirs. although souvenirs are also welcome.
+
+### R0830
+
+tum aur main planning a trip: 2 hours choosing the destination, 5 hours discussing food.
+
+### R0831
+
+our future home should have a rule: no boring days allowed. random dance breaks are compulsory.
+
+### R0832
+
+I wonder who'll be more dramatic when we have to assemble furniture. my money is on both of us.
+
+### R0833
+
+imagine buying something for the house and then spending an entire evening deciding where it should go.
+
+### R0834
+
+I want us to have a home where friends can visit, food is always available and laughter is unavoidable.
+
+### R0835
+
+tum mujhe future mein bhi itna hi tease krna. consistency is important.
+
+### R0836
+
+one day I'll make u coffee in our kitchen and pretend I'm a professional barista. presentation 10/10.
+
+### R0837
+
+I hope we never run out of random places to explore or random things to laugh about.
+
+### R0838
+
+future trip packing list: clothes, chargers, snacks, camera and one extremely confused boyfriend.
+
+### R0839
+
+imagine us choosing a house name. knowing us, it'll be something unnecessarily dramatic.
+
+### R0840
+
+I want our HOME to feel like the place where both of us can finally switch off and just exist.
+
+### R0841
+
+future me better remember to take more pictures with u instead of just taking pictures of u.
+
+### R0842
+
+tumhare saath grocery shopping bhi event ban jayegi. we'll enter for milk and leave with 12 unnecessary things.
+
+### R0843
+
+I hope our future arguments are mostly about whether to order food or cook. very important matters.
+
+### R0844
+
+imagine us looking back at these messages from our own home. that's a pretty cute thought.
+
+### R0845
+
+future husband checklist: cook occasionally, listen properly, take nice pictures and never underestimate dessert requirements.
+
+### R0846
+
+I don't know exactly what every future day will look like, but I hope it has plenty of us being ridiculous together.
+
+### R0847
+
+one day we'll have a whole collection of travel stories and I'll still be the person asking "ek aur photo?"
+
+### R0848
+
+our future home needs two things: a comfortable sofa and enough space for your dramatic reactions.
+
+### R0849
+
+I want the big adventures with u, but honestly the small everyday moments sound just as good.
+
+### R0850
+
+anyway, future HOME project is approved. budget, location and furniture pending. bakchodi already guaranteed. 😭❤️

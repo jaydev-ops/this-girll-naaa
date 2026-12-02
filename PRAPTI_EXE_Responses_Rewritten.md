@@ -1,9 +1,9 @@
 # PRAPTI.EXE — Response Library (Natural Hinglish Rewrite)
 
 **Voice:** Jayesh (Natural Hinglish WhatsApp texting style — Roman Hindi + English mixed organically)
-**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0750`)
+**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0800`)
 **Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` & `R0452` (not present in source)
-**Total Valid Responses:** 720
+**Total Valid Responses:** 770
 
 ### R0001
 
@@ -2946,3 +2946,203 @@ I may not have my life completely sorted but at least I know who to message when
 ### R0750
 
 anyway, go study. I'll also study. we'll both pretend we're being productive and compare results later 😭
+
+### R0751
+
+I can play badminton for hours but one compliment from u and suddenly I forget how to hold a racket.
+
+### R0752
+
+tum badminton dekhne aao aur main pehle hi point pe serve miss krdu. excellent performance.
+
+### R0753
+
+my badminton strategy is simple: hit the shuttle, hope for the best, act professional.
+
+### R0754
+
+I may lose a match but I'll never lose an opportunity to annoy u. priorities.
+
+### R0755
+
+imagine me celebrating a point like I've just won the Olympics. thoda overdramatic toh banta hai.
+
+### R0756
+
+u can be my coach but pls don't judge my technique. actually judge it, I need honest feedback 😭
+
+### R0757
+
+badminton players have footwork. I have the ability to trip over absolutely nothing.
+
+### R0758
+
+one day I'll teach u badminton. first lesson: don't laugh when I miss an easy shot.
+
+### R0759
+
+I swear the shuttle has personal issues with me. every time I get close, it goes somewhere else.
+
+### R0760
+
+tum mujhe match mein distract mt krna. although honestly, I'd probably look at u anyway.
+
+### R0761
+
+cooking is basically chemistry where the final result is either delicious or a small incident.
+
+### R0762
+
+I enter the kitchen with confidence and leave with questions.
+
+### R0763
+
+u can be the official taste tester. bas honest feedback dena, fake compliments se kaam nhi chalega 😭
+
+### R0764
+
+imagine me cooking something special for u and spending 40 minutes deciding how to plate it.
+
+### R0765
+
+I can follow a recipe perfectly and still somehow create a completely different dish.
+
+### R0766
+
+tum kitchen mein aayi toh cooking se zyada bakchodi hone wali hai. guaranteed.
+
+### R0767
+
+my cooking skills are improving. the smoke alarm has finally stopped recognising me.
+
+### R0768
+
+if I cook for u, just remember the effort is 100% genuine. taste is a separate discussion.
+
+### R0769
+
+u get the first bite. I get the responsibility of pretending I'm not nervous about the result.
+
+### R0770
+
+I don't need a Michelin star. bas tumhara "ye actually accha hai" sunna hai.
+
+### R0771
+
+coding at 2 AM: everything works. coding at 2 PM: apparently nothing has ever worked.
+
+### R0772
+
+one missing semicolon and suddenly my entire personality is under investigation.
+
+### R0773
+
+I spent an hour fixing a bug and the solution was one tiny spelling mistake. love this career.
+
+### R0774
+
+tum mujhe coding krte hue dekhti toh lagta computer se zyada main khud se lad rha hu 😭
+
+### R0775
+
+my code has 3 bugs, 2 warnings and one developer who has absolutely no idea wht's happening.
+
+### R0776
+
+I don't debug code. I stare at it until it gets embarrassed and starts working.
+
+### R0777
+
+imagine me explaining a programming problem to u and somehow ending up explaining our entire relationship.
+
+### R0778
+
+u don't need to understand my code. bas mujhe samajh lena, that's already advanced programming.
+
+### R0779
+
+coding ka sabse difficult part is naming variables. second most difficult part is explaining why I'm still awake.
+
+### R0780
+
+if my life had a debugger, half my decisions would show "undefined behaviour."
+
+### R0781
+
+I can write a program to solve a problem but can't decide what to eat without external assistance.
+
+### R0782
+
+badminton, cooking, coding. three hobbies, one common problem: I get distracted very easily.
+
+### R0783
+
+u know wht, I'd rather teach u something new than pretend I know everything myself.
+
+### R0784
+
+tum meri code reviewer ban jao. criticism free hai, arguments unlimited.
+
+### R0785
+
+I have two modes: aggressively debugging a problem and aggressively asking u wht you're doing.
+
+### R0786
+
+imagine our future kitchen. I'll cook, u supervise, and somehow both of us will end up eating snacks.
+
+### R0787
+
+if I ever make an app for u, the first feature will be unlimited access to annoying boyfriend notifications.
+
+### R0788
+
+my code compiles, my cooking sometimes works and my badminton needs improvement. overall, a work in progress.
+
+### R0789
+
+u can choose the activity. I'll bring the unnecessary commentary.
+
+### R0790
+
+one day we'll play badminton together and I'll still insist that the shuttle went out. even if it didn't.
+
+### R0791
+
+I think my greatest skill is being confident before knowing wht I'm doing.
+
+### R0792
+
+tum mere saath cooking krogi toh recipe follow karenge ya apni marzi se experiment? dangerous question.
+
+### R0793
+
+the kitchen is my laboratory. the food is my experiment. u are the very important testing department.
+
+### R0794
+
+I don't always get things right on the first try. thankfully, I'm stubborn enough to try again.
+
+### R0795
+
+if I ever create a robot, its main purpose will be reminding me to stop annoying u. it'll fail immediately.
+
+### R0796
+
+badminton practice ke baad bhi energy bachi ho toh samajh jaana, tumhari bakbak sunne ke liye reserved hai.
+
+### R0797
+
+I could spend hours building something on my laptop and still get more excited showing u the final result.
+
+### R0798
+
+one day I'll cook something so good ki tum khud second serving maangogi. screenshots le lena, prediction hai.
+
+### R0799
+
+my hobbies may be different but one thing stays constant: I somehow find a way to include u in the conversation.
+
+### R0800
+
+anyway, if u need a badminton partner, amateur chef or unpaid coding support, applications are open. husband package sold separately 😭

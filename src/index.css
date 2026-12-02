@@ -1,0 +1,170 @@
+:root {
+  --bg: #f6f3ee;
+  --text: #1c1917;
+  --red-top: #ff4757;
+  --red-mid: #e61e2e;
+  --red-bottom: #b8101f;
+  --red-edge: #8f0915;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.plain-stage {
+  position: relative;
+  min-height: 100dvh;
+  width: 100%;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.center-stack {
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Large, circular, cartoonish physical 3D button */
+.press-me-button {
+  position: relative;
+  width: min(64vw, 230px);
+  height: min(64vw, 230px);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+
+  color: #ffffff;
+  font-family: inherit;
+  font-size: clamp(1.5rem, 6vw, 2rem);
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-shadow: 0 2px 0 rgba(120, 0, 12, 0.45);
+
+  /* Subtle lighter upper surface and darker lower edge */
+  background:
+    radial-gradient(circle at 36% 24%, rgba(255, 255, 255, 0.34) 0%, rgba(255, 255, 255, 0) 42%),
+    linear-gradient(180deg, var(--red-top) 0%, var(--red-mid) 58%, var(--red-bottom) 100%);
+
+  /* Raised 3D depth + soft realistic contact shadow on the background */
+  box-shadow:
+    inset 0 4px 8px rgba(255, 255, 255, 0.35),
+    inset 0 -6px 10px rgba(120, 0, 12, 0.3),
+    0 12px 0 var(--red-edge),
+    0 16px 0 #740510,
+    0 24px 34px rgba(0, 0, 0, 0.24),
+    0 14px 16px rgba(0, 0, 0, 0.14);
+
+  transition:
+    transform 0.12s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.12s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.press-me-button:hover:not(:disabled) {
+  filter: brightness(1.03);
+}
+
+.press-me-button:active:not(:disabled) {
+  transform: translateY(10px);
+  box-shadow:
+    inset 0 3px 6px rgba(255, 255, 255, 0.25),
+    inset 0 -3px 6px rgba(120, 0, 12, 0.32),
+    0 3px 0 var(--red-edge),
+    0 6px 0 #740510,
+    0 10px 18px rgba(0, 0, 0, 0.2),
+    0 6px 8px rgba(0, 0, 0, 0.12);
+}
+
+.press-me-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Clean, readable response presentation (only appears after clicking) */
+.revealed-response {
+  margin-top: 2.25rem;
+  width: 100%;
+  max-width: 460px;
+  text-align: center;
+  animation: fadeUp 0.25s ease-out;
+}
+
+.revealed-text {
+  margin: 0;
+  font-size: clamp(1.02rem, 4vw, 1.15rem);
+  line-height: 1.6;
+  color: var(--text);
+  white-space: pre-line;
+  word-break: break-word;
+}
+
+/* Gentle falling particles */
+.particles-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 20;
+}
+
+.falling-particle {
+  position: absolute;
+  top: -2.5rem;
+  opacity: 0;
+  animation-name: gentleFall;
+  animation-timing-function: ease-in;
+  animation-fill-mode: forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gentleFall {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  12% {
+    opacity: 0.95;
+  }
+  85% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--drift-x, 20px), 105vh, 0) rotate(210deg);
+  }
+}

@@ -5,7 +5,7 @@
 - **Source file:** `PRAPTI_EXE_Responses_Ordered.md`
 - **Rewritten library:** `PRAPTI_EXE_Responses_Rewritten.md`
 - **Website JSON data:** `src/data/responses.json`
-- **Total responses rewritten & imported:** **271** (`R0001`–`R0071`, `R0101`–`R0250`, and `R0301`–`R0350` in ascending order)
+- **Total responses rewritten & imported:** **321** (`R0001`–`R0071`, `R0101`–`R0250`, and `R0301`–`R0400` in ascending order)
 
 ## Excluded / Absent IDs
 

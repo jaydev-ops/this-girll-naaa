@@ -1,9 +1,9 @@
 # PRAPTI.EXE — Response Library (Natural Hinglish Rewrite)
 
 **Voice:** Jayesh (Natural Hinglish WhatsApp texting style — Roman Hindi + English mixed organically)
-**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0250`, `R0301`–`R0350`)
+**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0250`, `R0301`–`R0400`)
 **Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` & `R0251`–`R0300` (not present in source)
-**Total Valid Responses:** 271
+**Total Valid Responses:** 321
 
 ### R0001
 
@@ -1147,3 +1147,203 @@ future wife privileges? tum toh abhi se unlimited bakchodi access le chuki ho.
 ### R0350
 
 anyway, MARRIAGE. no context. no explanation. just MARRIAGE. 😭
+
+### R0351
+
+i do like u... as a friend. pls respect my privacy during this difficult time 😭
+
+### R0352
+
+haa we're just friends. bas thoda extra attention, extra care and absolutely zero explanation.
+
+### R0353
+
+uss time "just friends" bolke kitna kuch hide kr rhe the hum 😭
+
+### R0354
+
+nothing suspicious here. two completely normal friends acting completely normal. definitely.
+
+### R0355
+
+the friend label was working harder than both of us combined.
+
+### R0356
+
+u really thought "just friends" was a believable explanation? adorable.
+
+### R0357
+
+m innocent. tum innocent. situation innocent. bas chemistry thodi suspicious thi.
+
+### R0358
+
+"as a friend" bolne ke baad bhi koi convince nhi hua tha, let's be honest.
+
+### R0359
+
+we were basically giving everyone a free comedy show with our denial.
+
+### R0360
+
+imagine liking someone and then confidently telling them it's friendship. outstanding strategy, Jayesh.
+
+### R0361
+
+arre haan, bas friends. isliye har chhoti baat itni special lagti thi. makes sense.
+
+### R0362
+
+tum bhi kuch kam nhi thi. friendship ke naam pe full romantic subplot chal rha tha 😭
+
+### R0363
+
+i should've received an award for pretending ki mujhe kuch samajh nhi aa rha.
+
+### R0364
+
+"just friends" was less of a relationship status and more of a cover-up operation.
+
+### R0365
+
+m sure our past selves would be very confused seeing us now.
+
+### R0366
+
+the way we both acted like nothing was happening. bro, EVERYTHING was happening.
+
+### R0367
+
+haa ji, totally platonic. ab bas ek dusre ko dekhke smile krna bhi band kr dete hain.
+
+### R0368
+
+u know what's funny? hum dono ko pata tha, bas officially accept krne ka scene alag tha.
+
+### R0369
+
+friendzone ka naam lekar kitni easily hum apne hi feelings ko confuse kr rhe the 😭
+
+### R0370
+
+if someone asks, we were just friends. if someone asks again, still friends. if they ask a third time, stop investigating.
+
+### R0371
+
+i was out here acting casual while internally doing a full analysis of every interaction.
+
+### R0372
+
+tumhare ek message ka meaning samajhne mein m kabhi kabhi pura detective ban jaata tha.
+
+### R0373
+
+the friendship allegations were strong. the evidence against them was stronger.
+
+### R0374
+
+honestly, "as a friend" deserves to be framed somewhere. historic dialogue.
+
+### R0375
+
+u could've just said u liked me. but nhi, suspense series banani thi 😭
+
+### R0376
+
+m not saying we were obvious, but subtle toh bilkul nhi the.
+
+### R0377
+
+uss phase mein humari conversations kaafi interesting thi. friendship ka naam, feelings ka kaam.
+
+### R0378
+
+remember when acting normal was the hardest part? yeah, neither do i. i was terrible at it.
+
+### R0379
+
+tum bas thoda sa attention deti thi and m poora din khush rehta tha. JUST FRIENDS BTW.
+
+### R0380
+
+i wonder how many times we both said "friend" while knowing exactly wht we meant.
+
+### R0381
+
+the plot twist wasn't that we liked each other. the plot twist was how long we pretended otherwise.
+
+### R0382
+
+"nothing's going on" — famous last words of two people jinke beech clearly kuch toh chal rha tha.
+
+### R0383
+
+i was trying to play it cool. tumhari smile ne pura plan kharab krdiya.
+
+### R0384
+
+u really had me acting like a normal friend. worst acting performance of my life.
+
+### R0385
+
+our friendship era had more tension than some entire TV shows 😭
+
+### R0386
+
+haan haan, just friends. bas favourite notification bhi tum, favourite person bhi tum. normal hai.
+
+### R0387
+
+i still find it funny ki humne itna time "just friends" ka defence kiya.
+
+### R0388
+
+the amount of overthinking behind one simple "hmm" was genuinely embarrassing.
+
+### R0389
+
+u'd say something sweet and m would immediately pretend it meant absolutely nothing. genius.
+
+### R0390
+
+we really took the scenic route from "just friends" to being each other's person.
+
+### R0391
+
+tumhare saamne cool banne ki koshish mein m apni normal personality hi bhool jaata tha.
+
+### R0392
+
+friendship status: questionable. mutual interest: under investigation. denial: professional level.
+
+### R0393
+
+m could've saved so much brainpower if i had just admitted ki i liked u 😭
+
+### R0394
+
+the funniest thing is we weren't even convincing ourselves properly.
+
+### R0395
+
+u were definitely not helping the "just friends" allegations either, madam.
+
+### R0396
+
+our old chats deserve a documentary. title: "No, We're Just Friends. Trust Us."
+
+### R0397
+
+sometimes m wanna go back and tell past me to stop overthinking and just enjoy talking to u.
+
+### R0398
+
+we went from pretending to be just friends to making fun of how badly we pretended. character development.
+
+### R0399
+
+idk what was more obvious, me liking u or me desperately trying not to make it obvious.
+
+### R0400
+
+anyway, just friends. always have been. nothing to see here. MOVE ALONG 😭

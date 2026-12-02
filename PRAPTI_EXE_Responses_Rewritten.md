@@ -1,516 +1,516 @@
 # PRAPTI.EXE — Response Library (Natural Hinglish Rewrite)
 
 **Voice:** Jayesh (Natural Hinglish WhatsApp texting style — Roman Hindi + English mixed organically)
-**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0600`)
+**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0650`)
 **Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` & `R0452` (not present in source)
-**Total Valid Responses:** 570
+**Total Valid Responses:** 620
 
 ### R0001
 
-oye babyy, text back naa. i'm pretending to be busy rn but my screen time is snitching on me
+oye babyy text back kr naa, m busy hone ka natak kr rha hu but screen time sab bol deta h
 
 ### R0002
 
-sleepyhead is being sleepy AGAIN?? even ur alarm clock has given up atp, just admit defeat
+sleepyhead ko firse neend aa rhi h?? yrr ab toh tera alarm bhi haar maan ke chala gaya
 
 ### R0003
 
-brain stopped working for a sec cus u looked cute. pls hold
+u itni cute dikh gyi ki mera brain ek sec ke liye hang ho gaya, ruk ja bhai
 
 ### R0004
 
-kittycat needs attention rn. u can ignore me ofc, but then i'll just yap 10x more, ur choice
+kittycat ko abhi attention chahiye. tu ignore karegi toh m aur 10x zyada bakbak krunga, dekh le
 
 ### R0005
 
-marriage dept is open again. employee 1: me. employee 2: also me. HR told me to chill but i'm not listening
+marriage dept firse khul gaya h. employee 1: main. employee 2: bhi main hi hu. koi rok lo mujhe
 
 ### R0006
 
-"i do like u... as a friend" haa haa sure, tell that to someone who actually believes it
+"i do like u... as a friend" haa haa bilkul, kisi aur ko bewakoof banana yrr
 
 ### R0007
 
-do NOT take me back to that Colaba garden yrr, i'll start remembering everything and become completely useless for the rest of the day
+Colaba ke us garden me wapas mt leke jaana mujhe, purani baatein yaad aayengi aur m pura din useless ho jaunga
 
 ### R0008
 
-still thinking abt Chocolate Heaven btw. u grabbed my arm, i almost kissed u, and neither of us has acted normal since
+Chocolate Heaven wala din abhi bhi yaad h btw. tune mera haath pakda, m almost kiss krne wala tha, aur tabse dono normal act nhi kr pa rhe
 
 ### R0009
 
-water's boiling, maggi's ready, and i'm fully prepared to feed u like it's a national ceremony. muh nhi banane ka, just eat
+paani ubal rha h, maggi ready h, aur m tujhe aise khilane ke liye ready hu jaise koi rasam ho. muh nhi banane ka, chup chap kha le
 
 ### R0010
 
-PRESENT MA'AMMM. 100% attendance, questionable academics, disturbingly high dedication to annoying u
+PRESENT MA'AMMM. attendance 100%, padhai ka kuch pata nhi, aur gf ke piche pagal hone me full marks
 
 ### R0011
 
-sneaky call time?? both of us online acting innocent while the headphones are missing in action
+sneaky call kre kya?? dono online baithke innocent ban rhe h aur headphones gayab h
 
 ### R0012
 
-missing u mode is stuck on again. tried restarting, didn't work, send help
+missing u wala mode on ho gaya h aur off hi nhi ho rha. restart krke dekh liya, kuch nhi hua
 
 ### R0013
 
-sleepyhead's sleep schedule is officially missing. last seen saying "i'm going to sleep" and then yapping for 2 more hours
+sleepyhead ka sleep schedule gayab h. last seen bol rhi thi "sone ja rhi hu" aur fir 2 ghante aur bakbak kri
 
 ### R0014
 
-one Naturals ice cream date and somehow it became permanent history in my head. worth it tho
+ek Naturals ice cream date kya kr li, mere dimaag me permanent history ban gyi h. worth it tha waise
 
 ### R0015
 
-was just staring at my phone smiling like an idiot. mom asked kya hua, i said "nothing" 💀
+phone dekh ke akele smile kr rha tha idiot jaise. ghar pe pucha kya hua, bola "kuch nhi" 💀
 
 ### R0016
 
-pls don't say the word marriage around me, i've already picked out the curtains in my head
+mere aas paas marriage word mt bola kr yrr, maine dimaag me ghar ke parde bhi choose kr liye h
 
 ### R0017
 
-u said "hehe" once and now i'm taking that as legal permission to annoy u for the next 6-8 business years
+tune ek baar "hehe" bol diya aur ab maine usko next 6-8 saal tak irritate krne ka license maan liya h
 
 ### R0018
 
-47 tabs open in my head rn. 46 are abt u, 1 is playing a random song, none of them close
+mere dimaag me 47 tabs khule h abhi. 46 tere baare me h, 1 me random gaana baj rha h, aur ek bhi band nhi hota
 
 ### R0019
 
-one Ujash PR assignment and somehow u ended up with a whole boyfriend. no refunds btw
+ek Ujash PR assignment krne gaye the aur tu ek pura boyfriend leke aa gyi. ab no refunds btw
 
 ### R0020
 
-asked sleepyhead how she's this cute and she just sent an emoji. zero help, thanks
+sleepyhead se pucha itni cute kyun h, madam ne ek emoji bhej ke kaam chala diya. bht badhiya
 
 ### R0021
 
-tried acting nonchalant today. lasted 4 seconds before i texted u again. don't judge me
+aaj nonchalant banne ka try kiya tha. 4 second me hi dubara text kr diya, judge mt krna pls
 
 ### R0022
 
-need one hug pls. whenever madam feels like it ofc, no pressure 😭
+ek hug chahiye yrr. jab madam ka mann kare tab de dena ofc, koi jaldi nhi h 😭
 
 ### R0023
 
-being babied by u is genuinely my fav activity, i'm resigning from adulthood effective immediately
+tujhse baby krwana mera fav kaam ban gaya h, m toh adulthood se resign kr rha hu abhi
 
 ### R0024
 
-the amount of "i miss uuu" i send is getting concerning, airtel might start charging me emotional data tax
+itta "i miss uuu" bhejta hu ki lagta h airtel wale emotional data ka alag bill bhejenge
 
 ### R0025
 
-u text once and my productivity drops to 0%. even my laptop is telling me to get a grip
+tera ek text aata h aur meri productivity 0% ho jaati h. laptop bhi bol rha h bhai sudhar ja
 
 ### R0026
 
-emergency meeting rn. agenda:
-1. u
-2. more u
-3. why are we not together rn
+urgent meeting h abhi. agenda:
+1. tu
+2. aur tu
+3. hum abhi saath kyun nhi h
 
 ### R0027
 
-random Colaba memory just hit me in 4K. don't ask why i'm smiling at nothing
+achanak se Colaba wali memory 4K me chal gyi dimaag me. mt puchna aise kyun smile kr rha hu
 
 ### R0028
 
-"let's talk for 5 mins"
-3 hours later: neither of us knows what time it is
+"bass 5 min baat krte h"
+3 ghante baad: dono ko time ka hosh hi nhi h
 
 ### R0029
 
-accidentally called myself Husband in my head again, skipped like 14 steps ngl
+dimaag me khud ko firse Husband bol diya, seedha 14 steps jump kr gaya hu m
 
 ### R0030
 
-told sleepyhead to go sleep and she sent another text. atp "sleepyhead" is just decorative
+sleepyhead ko bola ja so ja, usne reply me ek aur text kr diya. ab "sleepyhead" sirf naam ka reh gaya h
 
 ### R0031
 
-remembering our first date at Naturals... best ice cream, worst financial decision for my heart (no cancellation available)
+first date yaad aa gyi Naturals wali... ice cream toh mast thi, par dil ka sabse mehenga subscription lag gaya. cancel bhi nhi hota
 
 ### R0032
 
-caught myself smiling at our old chats again. "kya dekh rha hai" nothing yrr, totally normal behaviour
+purani chats padh ke hans rha tha. kisi ne pucha kya dekh rha h, bola kuch nhi, bilkul normal hu m
 
 ### R0033
 
-"just friends" again?? hawww. calling my lawyer rn
+"just friends" firse?? hawww. ruk abhi lawyer ko call krta hu
 
 ### R0034
 
-i'll make u maggi, i'll even feed u, buttt i cannot promise i won't just stare at u between every bite
+maggi bana dunga, khila bhi dunga, buttt yeh guarantee nhi de sakta ki har bite ke beech tujhe ghoorunga nhi
 
 ### R0035
 
-u texted and i literally dropped everything. responsibilities can wait, babyy texted
+tera msg aaya aur maine sab kuch chhod diya. kaam toh baadme bhi ho jayega, babyy ka text pehle
 
 ### R0036
 
-tried counting how many times i say "babyyy" in a day and lost count by noon. pls stop encouraging me
+ginne ka try kiya ki ek din me kitni baar "babyyy" bolta hu, dopahar se pehle hi ginti bhool gaya
 
 ### R0037
 
-already designing our future house in my head. u haven't approved the layout yet but i'm proceeding anyway
+future wale ghar ka design bana rha hu dimaag me. tune abhi approve nhi kiya h par m ruk nhi rha
 
 ### R0038
 
-u stole all my attention again and honestly i'm not even filing a complaint, i'm the main supplier
+tu mera saara dhyan chura leti h aur m complaint bhi nhi kr sakta cus m khud hi de deta hu
 
 ### R0039
 
-me: "i'm sleeping early tonight"
-also me 2 hrs later: still online waiting for one specific text
+main: "aaj jaldi sounga"
+also main 2 ghante baad: ek hi insaan ke text ka wait kr rha hu online baithke
 
 ### R0040
 
-u gave me one compliment and now i'm just smiling at the wall like a fool
+tune ek tareef kya kr di, m ab deewar ko dekh ke smile kr rha hu. pagal ho gaya hu fr
 
 ### R0041
 
-dangerous levels of yapping happening between us rn and neither of us is planning to stop
+dono milke bht zyada bakbak kr rhe h aajkal aur kisi ka rukne ka koi plan bhi nhi h
 
 ### R0042
 
-u: "u okay?"
-me: "yeah i'm good"
-(i am lying, i just miss u)
+tu: "u okay?"
+main: "haa theek hu"
+(jhoot bol rha hu, bass teri yaad aa rhi h)
 
 ### R0043
 
-opened my gallery to find ONE photo. 40 mins later i'm still scrolling through our pics and forgot what i was looking for
+gallery kholi thi EK photo dhundhne. 40 min se apni purani pics dekh rha hu aur bhool gaya dhundhna kya tha
 
 ### R0044
 
-kittycat needs affection. not tomorrow, not after ur work, RN. i've already sent 3 reminders
+kittycat ko abhi pyar chahiye. kal nhi, kaam ke baad nhi, ABHI. 3 reminder pehle hi bhej chuka hu
 
 ### R0045
 
-started planning random future trips for us. destination: anywhere. budget: dekh lenge. delusion: 100%
+humari future trips plan kr rha tha baithke. jagah: kahin bhi. budget: dekh lenge. delusion: full
 
 ### R0046
 
-"i'll stop annoying u" — biggest lie i've ever told u tbh
+"ab tujhe pareshan nhi krunga" — meri zindagi ka sabse bada jhoot tbh
 
 ### R0047
 
-accidentally brought up marriage in a completely unrelated convo again. don't ask how we got there
+ekdum random baat me firse marriage le aaya hu m. mt puchna waha tak kaise pohcha
 
 ### R0048
 
-u send one random text and i reply with 17 messages, 8 emojis and an entire life update. bass itta he
+tu ek random sa text krti h aur m 17 msgs, 8 emoji aur pura life update bhej deta hu. bass itta he
 
 ### R0049
 
-every time i look at u i literally forget what i was mid-sentence saying. happens every single time yrr
+har baar tujhe dekhta hu toh bhool jaata hu kya bol rha tha. har baar hota h yrr
 
 ### R0050
 
-ok last warning babyy, ur kittycat is out of fake excuses and is just sitting here waiting for u to come annoy him
+last warning h babyy, tere kittycat ke paas bahane khatam ho gaye h, ab bass baithke wait kr rha hu ki tu aake tang kare
 
 ### R0051
 
-trying to boot up common sense... loading... loading... nvm, not found
+common sense load krne ka try kr rha hu... loading... loading... chhod bhai, nhi mil rha
 
 ### R0052
 
-u sent a single "hmm" and now my brain has made 47 theories and a whole documentary. thn i realise u were just sleepy
+tune ek "hmm" bheja aur mere dimaag me 47 theories aur puri documentary ban gyi. thn pata chala tu bass sleepy thi
 
 ### R0053
 
-tried to act like a normal chill bf today. lasted 2 mins before i started talking abt marriage again
+aaj chill normal bf banne ka try kiya tha. 2 min baad hi firse shaadi ki baatein shuru kr di
 
 ### R0054
 
-too many thoughts running at once: sleepyhead, future house, why is she so cute... even my brain's RAM gave up
+ek saath bht kuch chal rha h dimaag me: sleepyhead, future ghar, yeh itni cute kyun h... RAM bhi bol rhi h bass kr bhai
 
 ### R0055
 
-new update dropped: extra yapping, unnecessary drama, and 300% more "babyyyy". still can't act normal tho
+naya update aaya h mujhme: extra bakbak, faltu drama, aur 300% zyada "babyyyy". normal hona abhi bhi nhi aaya
 
 ### R0056
 
-u said "hehe" and my brain just froze. give me 5 mins to recover
+tune "hehe" bola aur mera dimaag wahin ruk gaya. 5 min de recover hone ko
 
 ### R0057
 
-brain overheating rn. reason: u. solution: none, i'm in love with the problem
+dimaag garam ho rha h abhi. reason: tu. solution: kuch nhi, mujhe toh problem se hi pyar h
 
 ### R0058
 
-tried to act cool around u, failed immediately. last saved draft: "babyyyyyyyy 😭"
+tere saamne cool banne ki acting kri, 2 sec me fail ho gaya. last draft: "babyyyyyyyy 😭"
 
 ### R0059
 
-running on 2% battery rn and somehow u're the only charger that works
+2% battery pe chal rha hu rn aur pata nhi kaise sirf tu hi mera charger h
 
 ### R0060
 
-tried resetting myself to factory settings. turns out factory settings are also this dramatic
+khud ko factory reset krne ka try kiya tha. pata chala factory settings me bhi itna hi drama tha
 
 ### R0061
 
-made eye contact with u and my speech function just shut down. smiling for no reason again
+tujhse eye contact kya hua, bolna hi band ho gaya. bina baat ke smile kr rha hu firse
 
 ### R0062
 
-stuck in a loop: see Prapti -> smile -> think abt Prapti -> smile again -> forget what i was doing
+ek hi loop me fasa hu: Prapti ko dekho -> smile kro -> Prapti ke baare me socho -> fir smile kro -> bhool jao kya kr rha tha
 
 ### R0063
 
-someone asked what the prettiest thing in the room is and my brain just pointed at sleepyhead and refused to process anything else
+kisi ne pucha room me sabse pretty kya h, mere dimaag ne seedha sleepyhead pe point kr diya aur aage kuch socha hi nhi
 
 ### R0064
 
-supposed to be working rn. instead i'm daydreaming abt us doing literally nothing together
+kaam krna tha abhi. uske badle baithke soch rha hu ki hum dono saath me kuch na krte hue kaise lagenge
 
 ### R0065
 
-phone buzzed, opened it at light speed... wasn't even u. day ruined
+phone baja, itni speed me khola... tera msg bhi nhi tha. mood kharab kr diya
 
 ### R0066
 
-stored way too many little memories of us in my head. try deleting one and i'll give u a whole dramatic speech
+humari itni saari chhoti chhoti yaadein save kr rakhi h dimaag me. ek bhi delete krne ka bola toh pura bhashan de dunga
 
 ### R0067
 
-u said "babyyy" and my brain treated it like breaking national news
+tune "babyyy" bola aur mere dimaag ne usko breaking news bana diya
 
 ### R0068
 
-pretending to focus rn while a background process runs 24/7: "kya kar rhi hai sleepyhead"
+upar se kaam pe focus krne ka natak kr rha hu, andar ek hi cheez chal rhi h: "sleepyhead kya kr rhi hogi abhi"
 
 ### R0069
 
-only one thing works consistently in my head: see ur face -> stupid smile. every time
+mere dimaag ka sirf ek feature 100% kaam krta h: teri shakal dekho -> idiot jaise smile kro
 
 ### R0070
 
-independent adult mode: OFF. kittycat mode: ON. pls baby me
+independent adult mode: OFF. kittycat mode: ON. pls baby kr de thoda
 
 ### R0071
 
-tried using my brain today. result: null. it's busy thinking abt u
+aaj dimaag chalane ka try kiya. result: zero. pura time tere baare me hi soch rha tha
 
 ### R0101
 
-said "be back in 2 mins", it's been 3 hours... sorry i got distracted writing a whole para for u
+"2 min me aaya" bolke gaya tha, 3 ghante ho gaye... sorry tere liye lamba msg likhne me lag gaya tha
 
 ### R0102
 
-if u see a 5'10" idiot wandering around who answers to kittycat, husband, and "BABYYY", pls collect him, he's yapping again
+koi 5'10" ka pagal ghoomta dikhe jo kittycat, husband, ya "BABYYY" sunke mud jaaye toh le jaana, firse bakbak kr rha h
 
 ### R0103
 
-went missing inside our chat again, found 47 unread thoughts and one really dumb joke i forgot to send
+apni hi chat me kho gaya tha, 47 purani baatein mil gyi aur ek bekaar joke jo bhejna bhool gaya tha
 
 ### R0104
 
-"brown eyes, curly hair, super dramatic"
-"ma'am that's half the city"
-u: "unfortunately i know exactly which idiot"
+"brown eyes, curly hair, full dramatic"
+"ma'am aise toh aadhe log h yaha"
+tu: "unfortunately mujhe exact pata h kaunse idiot ki baat ho rhi h"
 
 ### R0105
 
-wasn't lost, was just spacing out imagining what i'd do if u randomly showed up right in front of me
+kho nhi gaya tha, bass baithke soch rha tha ki agar tu achanak saamne aa gyi toh m kya krunga
 
 ### R0106
 
-living rent-free in ur head btw. no rent, i pay in bad jokes and affection
+tere dimaag me bina rent ke reh rha hu btw. rent ke badle gande jokes aur pyar deta hu, acha deal h
 
 ### R0107
 
-missing from all my actual responsibilities rn. weirdly active wherever u're concerned tho
+apne saare zaroori kaamo se gayab hu rn. bass teri har baat me sabse pehle haazir rehta hu
 
 ### R0108
 
-if u see me waving at thin air, mind ur business, i was imagining a hug
+agar mujhe hawa me haath hilate hue dekh le toh ignore krna, m hug imagine kr rha tha
 
 ### R0109
 
-i keep zoning out mid-convo and coming back with "yk what?"
+baat krte krte beech me gayab ho jaata hu aur wapas aake bolta hu "yk what?"
 
 ### R0110
 
-found me!! was behind the screen waiting to send u another unnecessarily long text 😭
+mil gaya!! phone ke piche hi baitha tha tere liye ek aur lamba msg type krne ke liye 😭
 
 ### R0111
 
-sending 1 giant hug + 3 forehead kisses rn. delivery boy is a bit confused but he's trying his best
+1 bada wala hug + 3 forehead kisses bhej rha hu rn. delivery boy thoda confused h par koshish puri kr rha h
 
 ### R0112
 
-virtual affection parcel is out for delivery. physical delivery not supported rn unfortunately, deal with it
+pyar wala parcel out for delivery h. physical delivery abhi available nhi h yrr, adjust kr le thoda
 
 ### R0113
 
-prepared a custom hug for u: extra tight, zero awkwardness, includes complimentary "aur paas aao"
+tere liye custom hug ready kiya h: extra tight, zero awkwardness, aur saath me free "aur paas aao"
 
 ### R0114
 
-daily dose of forehead kisses is here. no OTP needed, just take them
+aaj ki forehead kisses ka quota aa gaya h. koi OTP nhi chahiye, chup chap le le
 
 ### R0115
 
-virtual cuddles stuck in a loop rn. estimated finish time: whenever u stop being adorable (so never)
+virtual cuddles loop me fas gaye h. tab tak chalenge jab tak tu cute lagna band nhi krti (mtlb kabhi nhi)
 
 ### R0116
 
-package arrived: one Jayesh, folded weirdly, emotionally attached, refusing to fit in the box
+parcel aa gaya: ek Jayesh, tedha medha fold kiya hua, emotionally chipka hua, box me fit hi nhi ho rha
 
 ### R0117
 
-sorry for the delay on those kisses, got distracted imagining ur reaction
+kisses bhejne me thoda late ho gaya, tera reaction imagine krne me busy ho gaya tha
 
 ### R0118
 
-free gift alert: one complimentary "i love u" with zero expiry date. haa bass itta he
+free gift: ek "i love u" bina kisi expiry date ke. haa bass itta he
 
 ### R0119
 
-upgraded myself to cuddle mode: random hugs, terrible jokes, and basically a human pillow
+khud ko cuddle mode pe update kr diya h: random hugs, gande jokes, aur free me human pillow
 
 ### R0120
 
-one tiny forehead kiss for sleepyhead. don't shake the box, contents are fragile and extremely dramatic
+sleepyhead ke liye ek chhoti si forehead kiss. box mt hilana, andar ka maal bht fragile aur dramatic h
 
 ### R0121
 
-filed a missing-u complaint in my head. reviewed it myself, stamped it, approved it. totally unbiased
+dimag me tere khilaaf missing-u ki complaint daali thi. khud hi check kri, khud hi approve kr di. bilkul fair system h
 
 ### R0122
 
-staring at the ceiling again. mom asked why, i said "aise hi". definitely not thinking abt u
+chhat ghoor rha hu baithke. kisi ne pucha kyun, bola "aise hi". bilkul bhi teri yaad nhi aa rhi thi
 
 ### R0123
 
-measured the distance between us: technically measurable, emotionally irrelevant, dramatically exaggerated by me
+hum dono ke beech ka distance check kiya: km me toh ginn sakte h, par dil ke hisaab se koi farak nhi padta (haan thoda drama kr rha hu)
 
 ### R0124
 
-tried sending u a hug over wifi. router got confused, airtel told me to keep them out of my relationship
+wifi se hug bhejne ka try kiya. router confuse ho gaya, airtel wale bole bhai hume apni relationship se bahar rakh
 
 ### R0125
 
-put my phone on airplane mode but my brain is still flying straight to wherever u are
+phone airplane mode pe daal diya par mera dimaag abhi bhi udke tere paas hi jaa rha h
 
 ### R0126
 
-me: "yeah i'm totally fine"
-my brain: "i miss her"
-caught in 4K
+main: "haa m bilkul theek hu"
+mera dimaag: "mujhe uski yaad aa rhi h"
+pakda gaya 💀
 
 ### R0127
 
-new unit of measurement: 1 Jayesh = missing someone enough to become completely annoying about it
+nayi unit banayi h: 1 Jayesh = kisi ko itna miss krna ki saamne wala pareshan ho jaaye
 
 ### R0128
 
-tried sending a hug via bluetooth, pairing failed. blaming apple, android, and everyone else except myself
+bluetooth se hug bhejne gaya, pair hi nhi hua. apple, android sabki galti h, meri bilkul nhi
 
 ### R0129
 
-asked the universe for u in person, got an animated button instead. fine, i'll take it
+bhagwan se tu saamne maangi thi, unhone ek button de diya. chalo koi nhi, yahi sahi
 
 ### R0130
 
-need a HUG_NOW() button that actually teleports me to u. technology is failing us fr
+ek HUG_NOW() button chahiye jo seedha teleport kr de tere paas. technology bht peeche h abhi fr
 
 ### R0131
 
-just popped into ur head wearing an imaginary hoodie. i look good, rightt? don't lie
+tere dimaag me ek imaginary hoodie pehen ke aaya hu abhi. acha lag rha hu na? jhoot mt bolna
 
 ### R0132
 
-just walked into the room. not physically, not on call, just in ur head saying "babyyyy"
+room me aa gaya hu. saamne nhi, call pe nhi, bass tere dimaag me baithke "babyyyy" bol rha hu
 
 ### R0133
 
-hologram Jayesh is here. 4K video, questionable audio, personality still under maintenance
+hologram Jayesh aa gaya h. 4K picture h, awaaz thodi bekaar h, aur harkatein abhi bhi waisi hi h
 
 ### R0134
 
-check outside ur door... jk nobody's there, i'm just living inside ur thoughts rn
+bahar check kr... jk koi nhi h bahar, m toh tere dimaag me hi baitha hu rn
 
 ### R0135
 
-a wild Jayesh appeared! ur options:
+ek wild Jayesh saamne aa gaya! options:
 - hug
 - kiss
-- bully affectionately
-- feed me
-- all of the above
-(running away won't work, i'll follow u with questions)
+- pyar se bully kr
+- khana khila
+- sab kuch
+(bhaag nhi sakti, piche piche sawaal puchte aaunga)
 
 ### R0136
 
-just sitting on an imaginary sofa waiting for u to finish wht u're doing. brought zero useful convo btw
+imaginary sofa pe baithke wait kr rha hu ki tu apna kaam khatam kre. kaam ki koi baat nhi laaya hu btw
 
 ### R0137
 
-if u see a weirdly shaped cloud outside carrying a banner that says "BABYYYY", yeah that's probably me
+bahar koi ajeeb sa badal dikhe jiske haath me "BABYYYY" likha banner ho toh haa woh m hi hu
 
 ### R0138
 
-my brain's got a bug where it just repeats "i love u" in random accents. not fixing it
+mere dimaag me bug aa gaya h, alag alag accent me "i love u" bolta rehta h. theek nhi krwa rha m
 
 ### R0139
 
-tried teleporting to u rn. ended up stuck in Mumbai with zero transport plan, classic
+abhi tere paas teleport hone ka try kiya tha. Mumbai me hi atak gaya bina kisi transport plan ke
 
 ### R0140
 
-cuddle mode activated. all other buttons disabled except "aur paas aao"
+cuddle mode on ho gaya h. baaki saare button band, sirf "aur paas aao" kaam kr rha h
 
 ### R0141
 
-random reminder: somewhere out here, one idiot thinks u're ridiculously special. unfortunately he's also very loud about it
+bass yaad dila rha tha, kahin ek idiot h jo tujhe bht special samajhta h. aur woh chup bhi nhi rehta is baare me
 
 ### R0142
 
-official bf stats:
-- looks: debatable
-- humour: questionable
-- common sense: missing
-- love for sleepyhead: way too high
+official bf report card:
+- shakal: theek thaak
+- jokes: bekaar
+- dimaag: gayab
+- sleepyhead ke liye pyar: had se zyada
 
 ### R0143
 
-hey, if today was a lot, u don't have to fix everything rn. take a breath, drink water, and be a little nice to urself ❤️
+sun, agar aaj ka din thoda heavy tha toh abhi sab kuch solve krne ki zaroorat nhi h. paani pee, saans le, aur khud pe thoda easy ho ja ❤️
 
 ### R0144
 
-ur personal cheerleader is here. zero professional training, terrible dance moves, 100% confidence in u
+tera personal cheerleader aa gaya h. training zero h, dance steps bekaar h, par tere pe bharosa 100% h
 
 ### R0145
 
-random forehead kiss for u. no occasion, no reason, just felt like it
+ek random forehead kiss tere liye. koi occasion nhi h, koi reason nhi h, bass mann kiya
 
 ### R0146
 
-officially applying to be ur fav notification. resume: 700 terrible jokes, 1000 sweet texts, zero qualifications
+teri fav notification banne ke liye apply kr rha hu. resume: 700 bekaar jokes, 1000 cute texts, zero qualification
 
 ### R0147
 
-sending u a dumb meme, 3 imaginary hugs, and a reminder that u deserve good things. no rejecting it
+ek ganda meme, 3 imaginary hugs, aur yeh reminder bhej rha hu ki tu bht kuch acha deserve krti h. mana mt krna
 
 ### R0148
 
-"if u could teleport to her rn, wht would u bring?"
-me: "myself"
-apparently they expected something useful, idk why
+"agar tu abhi uske paas teleport ho sake toh kya leke jayega?"
+main: "khud ko"
+pata nhi kyun unhe kuch aur kaam ki cheez chahiye thi
 
 ### R0149
 
-oye sleepyhead, u're allowed to have slow days, silly days, productive days, and completely useless days. i'll take all versions of u
+oye sleepyhead, tere slow din, silly din, productive din aur bilkul useless din sab chalenge. mujhe saari versions pasand h
 
 ### R0150
 
-one bf, one gf, way too many memories still left to make. and one serious rule: smile a bit okayyy? world has enough boring people already 😭❤️
+ek bf, ek gf, aur abhi bht saari memories banana baaki h. aur ek zaroori rule: thoda smile kr de okayyy? duniya me pehle hi bht boring log h 😭❤️
 
 ### R0151
 
@@ -533,7 +533,7 @@ sleepyhead ko firse ubaasi lete pakda. honestly yeh toh tera natural habitat h
 
 ### R0155
 
-tere alarm ne aaj resign kr diya. bol rha tha "bhai main aisi ladai nhi lad sakta jo pehle se haari hui ho"
+tere alarm ne aaj resign kr diya. bol rha tha "bhai m aisi ladai nhi lad sakta jo pehle se haari hui ho"
 
 ### R0156
 
@@ -565,7 +565,7 @@ galti se kisi bilkul random chat me "babyyy" type ho gaya aaj. keyboard ne sorry
 
 ### R0163
 
-wifey saamne aayi aur main aise act krne laga jaise humare 14 bache, ek EMI aur ghar ke bahar sabzi ka garden ho
+wifey saamne aayi aur m aise act krne laga jaise humare 14 bache, ek EMI aur ghar ke bahar sabzi ka garden ho
 
 ### R0164
 
@@ -581,7 +581,7 @@ wifey humare imaginary ghar ki CEO h. main bass "Usko Tang Krne Ka Head" hu
 
 ### R0167
 
-babyy aayi aur main bhool gaya ki main kya zaroori kaam kr rha tha
+babyy aayi aur m bhool gaya ki m kya zaroori kaam kr rha tha
 
 ### R0168
 
@@ -611,11 +611,11 @@ zoo se ek penguin bhaag ke mere dimaag me rent-free reh rhi h. zoo wale bole ab 
 
 ### R0174
 
-penguin chalna shuru hui aur main piche piche chal diya. kaha ja rhe h pata nhi, bass chal rhe h
+penguin chalna shuru hui aur m piche piche chal diya. kaha ja rhe h pata nhi, bass chal rhe h
 
 ### R0175
 
-princess chat me aayi aur main turant raj-darbar ka naukar ban gaya. kaam: full attention + gande jokes
+princess chat me aayi aur m turant raj-darbar ka naukar ban gaya. kaam: full attention + gande jokes
 
 ### R0176
 
@@ -627,15 +627,15 @@ khud ko princess ka bodyguard rakh liya h. kaam: pareshan krna, imaginary snacks
 
 ### R0178
 
-princess se kuch gira aur main bhag ke uthane gaya... pata chala meri apni izzat thi. waise bhi pehle hi kho chuka hu
+princess se kuch gira aur m bhag ke uthane gaya... pata chala meri apni izzat thi. waise bhi pehle hi kho chuka hu
 
 ### R0179
 
-aaj princess ko kuch bhi krne ki zaroorat nhi h. saara paperwork main dekh lunga
+aaj princess ko kuch bhi krne ki zaroorat nhi h. saara paperwork m dekh lunga
 
 ### R0180
 
-princess ne shanti maangi thi. main 3.7 second chup raha, mere hisaab se world record h yeh
+princess ne shanti maangi thi. m 3.7 second chup raha, mere hisaab se world record h yeh
 
 ### R0181
 
@@ -687,11 +687,11 @@ nickname generator hang ho gaya. output aaya: "meri chhoti sleepy penguin prince
 
 ### R0193
 
-naya title pass hua h: "meri saari attention churane ki CEO". voting me 100% haan aayi (sirf main hi tha board me)
+naya title pass hua h: "meri saari attention churane ki CEO". voting me 100% haan aayi (sirf m hi tha board me)
 
 ### R0194
 
-sleepyhead se pucha fav nickname kaunsa h, madam ne reply nhi diya, toh ab main saare use krunga
+sleepyhead se pucha fav nickname kaunsa h, madam ne reply nhi diya, toh ab m saare use krunga
 
 ### R0195
 
@@ -703,11 +703,11 @@ kisi ne meri contact list hack krke har naam "my fav person" pe set kr diya. mer
 
 ### R0197
 
-sleepyhead aur penguin blanket ke liye lad rhi thi toh main bhi usi blanket me ghus gaya. problem solve
+sleepyhead aur penguin blanket ke liye lad rhi thi toh m bhi usi blanket me ghus gaya. problem solve
 
 ### R0198
 
-malkin ne meeting bulayi, wifey aayi, princess ne snacks maange, penguin so gyi. main baithke notes likh rha hu
+malkin ne meeting bulayi, wifey aayi, princess ne snacks maange, penguin so gyi. m baithke notes likh rha hu
 
 ### R0199
 
@@ -750,7 +750,7 @@ kittycat ko attention chahiye. lakshan: ghoorna, insaano wali bhasha me meow krn
 
 ### R0207
 
-sunne me aaya h kittyCats raat ko jagte h, tabhi main raat 2 baje bhi bakbak krne ke liye ready rehta hu
+sunne me aaya h kittyCats raat ko jagte h, tabhi m raat 2 baje bhi bakbak krne ke liye ready rehta hu
 
 ### R0208
 
@@ -838,7 +838,7 @@ chhotu baby mode pe shift ho gaya hu abhi. aaram se baat krna aur bht saara pati
 
 ### R0228
 
-tune ek tareef kri aur main aise uchhal rha hu jaise world cup jeet liya ho
+tune ek tareef kri aur m aise uchhal rha hu jaise world cup jeet liya ho
 
 ### R0229
 
@@ -872,11 +872,11 @@ aquarium se bhaag ke teri contact list me rehne aa gaya. unhone wapas lene se ma
 
 ### R0236
 
-My Love mode on h aur main ajeeb sa soft ho gaya hu. kisi ko batana mt pls
+My Love mode on h aur m ajeeb sa soft ho gaya hu. kisi ko batana mt pls
 
 ### R0237
 
-ek lobster kisi insaan ka imaginary haath pakde baitha h. scientists confuse h, main chill kr rha hu
+ek lobster kisi insaan ka imaginary haath pakde baitha h. scientists confuse h, m chill kr rha hu
 
 ### R0238
 
@@ -911,7 +911,7 @@ interview khatam
 
 ### R0244
 
-7 nicknames, 1 banda, 0% chance ki main asli naam pe mudunga jab sleepyhead "babyyy" bolti h
+7 nicknames, 1 banda, 0% chance ki m asli naam pe mudunga jab sleepyhead "babyyy" bolti h
 
 ### R0245
 
@@ -927,7 +927,7 @@ apni personalities alag krne gaya tha: kittycat jaane ko ready nhi, husband ko r
 
 ### R0248
 
-nickname list full ho gyi thi par maine ek aur add kr diya: "woh idiot jisse main pyar krti hu"
+nickname list full ho gyi thi par maine ek aur add kr diya: "woh idiot jisse m pyar krti hu"
 
 ### R0249
 
@@ -954,7 +954,7 @@ bro that girl really heard her name and went straight into school mode 😭
 
 ### R0252
 
-"Present ma'am" at McDonald's is crazy work. I'm still not over it.
+"Present ma'am" at McDonald's is crazy work. m still not over it.
 
 ### R0253
 
@@ -998,7 +998,7 @@ the fact that we both found the exact same thing hilarious. elite comedy compati
 
 ### R0263
 
-I'm convinced that McDonald's visit came with a hidden comedy subscription.
+m convinced that McDonald's visit came with a hidden comedy subscription.
 
 ### R0264
 
@@ -1035,7 +1035,7 @@ i think we laughed more about that one response than the actual conversation we 
 
 ### R0272
 
-"Present ma'am" 😭 yrr bas, I can hear it in my head again.
+"Present ma'am" 😭 yrr bas, m can hear it in my head again.
 
 ### R0273
 
@@ -1131,7 +1131,7 @@ this is the kind of inside joke that sounds so stupid until u were actually ther
 
 ### R0296
 
-I'm pretty sure we could bring up that incident after 10 years and still start laughing.
+m pretty sure we could bring up that incident after 10 years and still start laughing.
 
 ### R0297
 
@@ -1183,7 +1183,7 @@ excuse me, who gave u permission to make me imagine an entire future from one se
 
 ### R0309
 
-"MARRIAGE" and suddenly I'm sitting here like a very serious candidate for the position.
+"MARRIAGE" and suddenly m sitting here like a very serious candidate for the position.
 
 ### R0310
 
@@ -1191,7 +1191,7 @@ acha toh abhi se husband duties ka orientation shuru krna hai kya? 😭
 
 ### R0311
 
-tum bas ek baar bolo and I'm ready to act like shaadi ki planning committee.
+tum bas ek baar bolo and m ready to act like shaadi ki planning committee.
 
 ### R0312
 
@@ -1199,7 +1199,7 @@ i was being normal for 0.3 seconds. then u happened.
 
 ### R0313
 
-madam casually says something and I'm already thinking "haan ji, noted."
+madam casually says something and m already thinking "haan ji, noted."
 
 ### R0314
 
@@ -1211,7 +1211,7 @@ u do realise u can't say things like that and then expect me to be chill na 😭
 
 ### R0316
 
-haan haan, I'm listening. future husband training is going very well.
+haan haan, m listening. future husband training is going very well.
 
 ### R0317
 
@@ -1239,7 +1239,7 @@ tumhare saath baat krte krte kabhi kabhi lagta hai we're skipping 17 chapters.
 
 ### R0323
 
-"future husband" allegations? I'm pleading guilty, your honour.
+"future husband" allegations? m pleading guilty, your honour.
 
 ### R0324
 
@@ -1271,7 +1271,7 @@ i have officially lost the ability to hear the word marriage without thinking of
 
 ### R0331
 
-u say "MARRIAGE" and I'm suddenly the most obedient person alive.
+u say "MARRIAGE" and m suddenly the most obedient person alive.
 
 ### R0332
 
@@ -1279,7 +1279,7 @@ acha ji, toh madam ka plan clear hai. ab bas mujhe instructions milni baaki hai.
 
 ### R0333
 
-this is getting serious. I'm gonna need a notebook just to keep up with our marriage references.
+this is getting serious. m gonna need a notebook just to keep up with our marriage references.
 
 ### R0334
 
@@ -1287,11 +1287,11 @@ tumhare saath future ka topic bhi comedy show ban jaata hai 😭
 
 ### R0335
 
-one minute we're discussing random stuff, next minute I'm being evaluated for husband material.
+one minute we're discussing random stuff, next minute m being evaluated for husband material.
 
 ### R0336
 
-don't worry, I'm taking my imaginary husband responsibilities very seriously.
+don't worry, m taking my imaginary husband responsibilities very seriously.
 
 ### R0337
 
@@ -1331,7 +1331,7 @@ madam ka ek "haan" and meri imaginary wedding planner career begins.
 
 ### R0346
 
-u know wht, I'm just gonna agree. tumse debate krne mein meri haar fixed hai.
+u know wht, m just gonna agree. tumse debate krne mein meri haar fixed hai.
 
 ### R0347
 
@@ -1339,7 +1339,7 @@ the fact that we can turn one word into an entire ongoing joke is genuinely impr
 
 ### R0348
 
-stop being so casually adorable. I'm trying to maintain my very serious husband image.
+stop being so casually adorable. m trying to maintain my very serious husband image.
 
 ### R0349
 
@@ -1375,7 +1375,7 @@ u really thought "just friends" was a believable explanation? adorable.
 
 ### R0357
 
-I'm innocent. tum innocent. situation innocent. bas chemistry thodi suspicious thi.
+m innocent. tum innocent. situation innocent. bas chemistry thodi suspicious thi.
 
 ### R0358
 
@@ -1407,7 +1407,7 @@ i should've received an award for pretending ki mujhe kuch samajh nhi aa rha.
 
 ### R0365
 
-I'm sure our past selves would be very confused seeing us now.
+m sure our past selves would be very confused seeing us now.
 
 ### R0366
 
@@ -1435,7 +1435,7 @@ i was out here acting casual while internally doing a full analysis of every int
 
 ### R0372
 
-tumhare ek message ka meaning samajhne mein main kabhi kabhi pura detective ban jaata tha.
+tumhare ek message ka meaning samajhne mein m kabhi kabhi pura detective ban jaata tha.
 
 ### R0373
 
@@ -1451,7 +1451,7 @@ u could've just said u liked me. but nhi, suspense series banani thi 😭
 
 ### R0376
 
-I'm not saying we were obvious, but subtle toh bilkul nhi the.
+m not saying we were obvious, but subtle toh bilkul nhi the.
 
 ### R0377
 
@@ -1463,7 +1463,7 @@ remember when acting normal was the hardest part? yeah, neither do i. i was terr
 
 ### R0379
 
-tum bas thoda sa attention deti thi and main poora din khush rehta tha. JUST FRIENDS BTW.
+tum bas thoda sa attention deti thi and m poora din khush rehta tha. JUST FRIENDS BTW.
 
 ### R0380
 
@@ -1503,7 +1503,7 @@ the amount of overthinking behind one simple "hmm" was genuinely embarrassing.
 
 ### R0389
 
-u'd say something sweet and I would immediately pretend it meant absolutely nothing. genius.
+u'd say something sweet and m would immediately pretend it meant absolutely nothing. genius.
 
 ### R0390
 
@@ -1511,7 +1511,7 @@ we really took the scenic route from "just friends" to being each other's person
 
 ### R0391
 
-tumhare saamne cool banne ki koshish mein main apni normal personality hi bhool jaata tha.
+tumhare saamne cool banne ki koshish mein m apni normal personality hi bhool jaata tha.
 
 ### R0392
 
@@ -1519,7 +1519,7 @@ friendship status: questionable. mutual interest: under investigation. denial: p
 
 ### R0393
 
-I could've saved so much brainpower if i had just admitted ki i liked u 😭
+m could've saved so much brainpower if i had just admitted ki i liked u 😭
 
 ### R0394
 
@@ -1535,7 +1535,7 @@ our old chats deserve a documentary. title: "No, We're Just Friends. Trust Us."
 
 ### R0397
 
-sometimes I wanna go back and tell past me to stop overthinking and just enjoy talking to u.
+sometimes m wanna go back and tell past me to stop overthinking and just enjoy talking to u.
 
 ### R0398
 
@@ -1587,7 +1587,7 @@ ek packet Maggi aur itni saari bakchodi. excellent value for money.
 
 ### R0410
 
-the way food somehow becomes more interesting when I'm sharing it with u.
+the way food somehow becomes more interesting when m sharing it with u.
 
 ### R0411
 
@@ -1615,7 +1615,7 @@ spicy panipuri khaane ka confidence alag level ka hai madam ka 😭
 
 ### R0417
 
-tum spicy panipuri enjoy krti ho and I'm just here respecting ur bravery.
+tum spicy panipuri enjoy krti ho and m just here respecting ur bravery.
 
 ### R0418
 
@@ -1631,7 +1631,7 @@ brownie at Mukesh Patel. bas naam sunke hi brain ne dessert mode activate krdiya
 
 ### R0421
 
-we had brownies and somehow I'm still more interested in the company than the dessert. suspicious.
+we had brownies and somehow m still more interested in the company than the dessert. suspicious.
 
 ### R0422
 
@@ -1659,7 +1659,7 @@ u: "bas thoda sa khaungi." also u: somehow involved in 80% of the food.
 
 ### R0428
 
-I'm not saying u steal bites, but my plate has filed a formal complaint.
+m not saying u steal bites, but my plate has filed a formal complaint.
 
 ### R0429
 
@@ -1683,7 +1683,7 @@ feeding u was cute. pretending i wasn't enjoying it was the difficult part 😭
 
 ### R0434
 
-tumhare liye kuch tasty mil jaaye toh suddenly I'm the most generous person alive.
+tumhare liye kuch tasty mil jaaye toh suddenly m the most generous person alive.
 
 ### R0435
 
@@ -1703,7 +1703,7 @@ i think we should open a restaurant. menu mein sirf Maggi, brownies and unnecess
 
 ### R0439
 
-food tastes good. food with u tastes better. yes, I'm being cheesy. deal with it.
+food tastes good. food with u tastes better. yes, m being cheesy. deal with it.
 
 ### R0440
 
@@ -1723,7 +1723,7 @@ i volunteer as your official dessert supplier. salary negotiable, payment in smi
 
 ### R0444
 
-u can choose the food. I'm choosing the company. seems like a fair deal.
+u can choose the food. m choosing the company. seems like a fair deal.
 
 ### R0445
 
@@ -1751,7 +1751,7 @@ anyway, if there's Maggi, brownies or anything sweet involved, save me a seat. t
 
 ### R0451
 
-remember our first date? I was probably trying so hard to act normal 😭
+remember our first date? m was probably trying so hard to act normal 😭
 
 ### R0453
 
@@ -1771,7 +1771,7 @@ second date at Colaba. apparently walking around with u was enough entertainment
 
 ### R0457
 
-Colaba garden mein tum mujhe push kr rhi thi and I was just accepting my fate 😭
+Colaba garden mein tum mujhe push kr rhi thi and m was just accepting my fate 😭
 
 ### R0458
 
@@ -1803,11 +1803,11 @@ Chocolate Heaven: brownie vibes, arm grabbing and one very confused Jayesh.
 
 ### R0465
 
-I had one job: understand the situation. instead i chose to be professionally clueless.
+m had one job: understand the situation. instead i chose to be professionally clueless.
 
 ### R0466
 
-u were giving me hints and I was probably waiting for a PowerPoint presentation 😭
+u were giving me hints and m was probably waiting for a PowerPoint presentation 😭
 
 ### R0467
 
@@ -1819,7 +1819,7 @@ that day my brain had two tabs open: "she's cute" and "no bro, just friends."
 
 ### R0469
 
-tumne mera arm pakda and I forgot how to behave like a normal human being.
+tumne mera arm pakda and m forgot how to behave like a normal human being.
 
 ### R0470
 
@@ -1831,7 +1831,7 @@ our early dates had such a funny combination of nervousness and pretending to be
 
 ### R0472
 
-I wish I could watch those moments again just to see how obvious we were being.
+m wish i could watch those moments again just to see how obvious we were being.
 
 ### R0473
 
@@ -1875,7 +1875,7 @@ u grabbing my arm was a small moment for u, but my brain made it a whole cinemat
 
 ### R0483
 
-the almost-kiss situation was funny because I was literally the only person not understanding the plot.
+the almost-kiss situation was funny because m was literally the only person not understanding the plot.
 
 ### R0484
 
@@ -1899,7 +1899,7 @@ Naturals was supposed to be about ice cream. somehow the person sitting with me 
 
 ### R0489
 
-u probably don't realise how many tiny moments from those dates I'm still carrying around.
+u probably don't realise how many tiny moments from those dates m still carrying around.
 
 ### R0490
 
@@ -1943,7 +1943,7 @@ looking back, the best part of those dates wasn't where we went. it was getting 
 
 ### R0500
 
-anyway, if we ever redo those first dates, I promise I'll be slightly less clueless. no guarantees though 😭
+anyway, if we ever redo those first dates, m promise i'll be slightly less clueless. no guarantees though 😭
 
 ### R0501
 
@@ -1955,7 +1955,7 @@ imagine joining an event and accidentally finding ur favourite person there. une
 
 ### R0503
 
-I went there for PR duties. apparently life had a completely different agenda.
+m went there for PR duties. apparently life had a completely different agenda.
 
 ### R0504
 
@@ -1987,7 +1987,7 @@ Ujash PR department deserves a bonus. recruitment kaafi successful tha 😭
 
 ### R0511
 
-I'm still impressed by how casually our story started. no dramatic entry, bas normal conversations.
+m still impressed by how casually our story started. no dramatic entry, bas normal conversations.
 
 ### R0512
 
@@ -1995,7 +1995,7 @@ one event, a few conversations and suddenly someone occupies an unreasonable amo
 
 ### R0513
 
-tumse pehli baar baat hui thi and I had no clue kitni bakchodi aage hone wali hai.
+tumse pehli baar baat hui thi and m had no clue kitni bakchodi aage hone wali hai.
 
 ### R0514
 
@@ -2007,7 +2007,7 @@ the event ended but apparently the consequences were permanent 😭
 
 ### R0516
 
-I should probably send Ujash a thank-you note. kaafi useful introduction karwaya tha.
+m should probably send Ujash a thank-you note. kaafi useful introduction karwaya tha.
 
 ### R0517
 
@@ -2027,7 +2027,7 @@ who needs a movie introduction when real life gives u an Ujash origin story?
 
 ### R0521
 
-I wonder if anyone at that event would've guessed ki humari itni lambi story banegi.
+m wonder if anyone at that event would've guessed ki humari itni lambi story banegi.
 
 ### R0522
 
@@ -2063,7 +2063,7 @@ i think Ujash deserves a permanent mention in our personal history books.
 
 ### R0530
 
-I went in expecting an event and came out with a person worth remembering. fair trade.
+m went in expecting an event and came out with a person worth remembering. fair trade.
 
 ### R0531
 
@@ -2099,7 +2099,7 @@ u made a random college event feel like the beginning of something worth keeping
 
 ### R0539
 
-I'm still claiming Ujash was the best event purely because of its unexpected side effects.
+m still claiming Ujash was the best event purely because of its unexpected side effects.
 
 ### R0540
 
@@ -2119,7 +2119,7 @@ Ujash memories are proof ki kabhi kabhi best things happen without planning.
 
 ### R0544
 
-I can't even look at the word PR without remembering how this whole thing started.
+m can't even look at the word PR without remembering how this whole thing started.
 
 ### R0545
 
@@ -2345,3 +2345,203 @@ u and me on call: no agenda, no plan, unlimited bakchodi.
 ### R0600
 
 anyway, if u ever need someone to waste time with professionally, my applications are permanently open. 😭
+
+### R0601
+
+u send me one reel and suddenly I've got 17 more things to show u. this is how it starts.
+
+### R0602
+
+our Instagram DMs are basically a museum of things that reminded us of each other.
+
+### R0603
+
+I open Instagram to check one notification and 40 minutes disappear. tumhari galti hai obviously.
+
+### R0604
+
+"ye dekh" — probably the most powerful sentence in our digital relationship 😭
+
+### R0605
+
+u ever send a reel and wait for my reaction like it's a movie premiere?
+
+### R0606
+
+the way one random reel can start an entirely unrelated conversation.
+
+### R0607
+
+I don't need an algorithm. apparently tum hi decide krti ho meri daily entertainment.
+
+### R0608
+
+sending reels is just our way of saying "I saw this and immediately thought of u."
+
+### R0609
+
+u send 10 reels, I watch 3, forget the rest and then ask wht was the first one. professional behaviour.
+
+### R0610
+
+our shared Instagram feed probably knows more about our humour than most people do.
+
+### R0611
+
+Raabta starts playing and suddenly everything feels a little more cinematic.
+
+### R0612
+
+I swear some songs just sound better when they remind me of u.
+
+### R0613
+
+I Wanna Be Yours is playing and I'm pretending I'm not being ridiculously cheesy rn.
+
+### R0614
+
+Pehli Mohabbat ka naam hi kaafi hai. ab playlist ko bhi personal attacks krne hain kya 😭
+
+### R0615
+
+Zulfein comes on and my brain immediately forgets whatever it was doing.
+
+### R0616
+
+Who Am I? is one of those songs jisko sunke I just sit there for a second.
+
+### R0617
+
+tumhari wajah se meri playlist mein bhi thodi extra feelings aa gayi hain. thanks i guess.
+
+### R0618
+
+Divine playing in the background while I'm sending u the most unserious message possible. range dekho.
+
+### R0619
+
+I can go from Divine to a romantic song in one shuffle. my music taste has no fixed personality.
+
+### R0620
+
+one thing about me: if a song crosses 6 minutes, I'm already checking how much is left 😭
+
+### R0621
+
+tum 8-minute song recommend krogi and I'll be sitting there negotiating with the progress bar.
+
+### R0622
+
+6 minutes is my limit. after that the song needs a valid reason to continue.
+
+### R0623
+
+I don't skip songs because they're bad. sometimes I just have places to be, madam.
+
+### R0624
+
+u can have an entire playlist. bas 6-minute songs ka surprise attack mt krna.
+
+### R0625
+
+imagine making a playlist together and then fighting over the skip button. very us.
+
+### R0626
+
+I wonder how many songs I'll associate with u without even realising it.
+
+### R0627
+
+some songs are just songs. some songs suddenly become memories. unfair system.
+
+### R0628
+
+u send me a song and now I have to listen to it 14 times to understand why u sent it 😭
+
+### R0629
+
+playlist shuffle is dangerous. ek second romantic, next second Divine. emotional whiplash.
+
+### R0630
+
+I need a playlist that sounds like our conversations: random, chaotic and occasionally suspiciously cute.
+
+### R0631
+
+tumhare bheje hue songs ko skip krna bhi thoda personal betrayal lagta hai.
+
+### R0632
+
+I like how music can remind me of a particular person without even trying.
+
+### R0633
+
+one song, one memory, and suddenly I'm smiling at my phone. embarrassing.
+
+### R0634
+
+if I ever make a playlist called "songs that remind me of u", pls don't judge the title.
+
+### R0635
+
+our music taste might not always match but tumhe songs bhejna is still a hobby.
+
+### R0636
+
+u know a song is stuck in my head when I start randomly typing its name in chat.
+
+### R0637
+
+I don't always know wht to reply, but I can always send u a reel. problem solved.
+
+### R0638
+
+the reels we send each other make absolutely no sense to outsiders. perfect.
+
+### R0639
+
+tumhara algorithm and mera algorithm milke ek third personality bana chuke hain 😭
+
+### R0640
+
+I was having a productive day until one reel reminded me of u. productivity cancelled.
+
+### R0641
+
+imagine someone checking our DMs and trying to understand why we're laughing at a completely unrelated video.
+
+### R0642
+
+u don't even have to explain why u sent a reel. I'll probably understand the nonsense eventually.
+
+### R0643
+
+I think our playlist needs categories: romantic, bakchodi, Divine and songs that are unnecessarily long.
+
+### R0644
+
+tum gaane recommend krti rehna. I'll continue judging their duration like a strict examiner.
+
+### R0645
+
+Raabta, Zulfein, Pehli Mohabbat... madam has successfully occupied multiple playlist slots.
+
+### R0646
+
+sometimes I replay a song just because the first listen made me think of u. haan ji, very normal behaviour.
+
+### R0647
+
+I could send u a whole paragraph but instead here's a reel. communication skills: questionable.
+
+### R0648
+
+our reels have no storyline, no genre and absolutely no quality control. 10/10 collection.
+
+### R0649
+
+I hope u know that whenever I find something ridiculously funny, sending it to u is almost automatic now.
+
+### R0650
+
+anyway, send me another song. I'll listen properly. unless it's 9 minutes long. then we need to talk. 😭

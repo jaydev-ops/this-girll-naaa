@@ -1,9 +1,9 @@
 # PRAPTI.EXE — Response Library (Natural Hinglish Rewrite)
 
 **Voice:** Jayesh (Natural Hinglish WhatsApp texting style — Roman Hindi + English mixed organically)
-**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0450`)
-**Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` (not present in source)
-**Total Valid Responses:** 421
+**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0500`)
+**Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` & `R0452` (not present in source)
+**Total Valid Responses:** 470
 
 ### R0001
 
@@ -1748,3 +1748,199 @@ one day we'll probably remember some random snack we shared and start laughing a
 ### R0450
 
 anyway, if there's Maggi, brownies or anything sweet involved, save me a seat. tumhare saath khaana hai. ❤️
+
+### R0451
+
+remember our first date? m was probably trying so hard to act normal 😭
+
+### R0453
+
+first date pe dono ka scene alag hi tha. bahar se normal, andar se full buffering.
+
+### R0454
+
+imagine going on a date and then becoming someone's favourite notification. crazy plot.
+
+### R0455
+
+Naturals ke baad bhi mujhe ice cream se zyada tum yaad reh gayi. embarrassing for the ice cream honestly.
+
+### R0456
+
+second date at Colaba. apparently walking around with u was enough entertainment.
+
+### R0457
+
+Colaba garden mein tum mujhe push kr rhi thi and m was just accepting my fate 😭
+
+### R0458
+
+we went for a walk and somehow holding hands became the most memorable part of the entire outing.
+
+### R0459
+
+Colaba was a dangerous place. too many cute moments, not enough brain cells.
+
+### R0460
+
+uss garden mein hum dono ko shayad pata tha wht was going on. bas kisi ne officially kuch nhi bola 😭
+
+### R0461
+
+Chocolate Heaven ka naam sunte hi mujhe dessert se pehle woh arm-grabbing moment yaad aata hai.
+
+### R0462
+
+u grabbed my arm and my brain immediately stopped offering useful services.
+
+### R0463
+
+the funniest part is i was thinking "she's just a friend" while behaving like a guy who was absolutely NOT thinking that.
+
+### R0464
+
+Chocolate Heaven: brownie vibes, arm grabbing and one very confused Jayesh.
+
+### R0465
+
+m had one job: understand the situation. instead i chose to be professionally clueless.
+
+### R0466
+
+u were giving me hints and m was probably waiting for a PowerPoint presentation 😭
+
+### R0467
+
+imagine almost kissing someone and still telling urself "haan bas friends." incredible self-deception.
+
+### R0468
+
+that day my brain had two tabs open: "she's cute" and "no bro, just friends."
+
+### R0469
+
+tumne mera arm pakda and m forgot how to behave like a normal human being.
+
+### R0470
+
+i genuinely think my past self needed a software update to understand obvious situations.
+
+### R0471
+
+our early dates had such a funny combination of nervousness and pretending to be completely chill.
+
+### R0472
+
+m wish i could watch those moments again just to see how obvious we were being.
+
+### R0473
+
+we really had the cutest little moments and then acted like nothing happened. priorities 😭
+
+### R0474
+
+one thing about our dates: the actual plan is never as memorable as the random things that happen.
+
+### R0475
+
+u made even a normal walk feel like something i'd want to remember.
+
+### R0476
+
+Colaba garden deserves a thank-you card for hosting our nonsense.
+
+### R0477
+
+i wonder what the past version of us would say if they saw us now. probably "WAIT WHAT HAPPENED?" 😭
+
+### R0478
+
+first date, second date, random walks... somehow every outing gave us another inside joke.
+
+### R0479
+
+tumhare saath photos se zyada memories collect ho gayi hain.
+
+### R0480
+
+the way i used to overthink every little interaction. bro was doing unpaid research.
+
+### R0481
+
+Chocolate Heaven really witnessed me being confidently confused.
+
+### R0482
+
+u grabbing my arm was a small moment for u, but my brain made it a whole cinematic universe.
+
+### R0483
+
+the almost-kiss situation was funny because m was literally the only person not understanding the plot.
+
+### R0484
+
+i was so busy trying to act casual ki casual rehna hi bhool gaya.
+
+### R0485
+
+Colaba walk, holding hands and two people pretending their hearts weren't doing cartwheels.
+
+### R0486
+
+sometimes i think our first few dates were just us discovering new ways to be awkward together.
+
+### R0487
+
+u know wht, i'd happily repeat those random walks. same place, same bakchodi, same u.
+
+### R0488
+
+Naturals was supposed to be about ice cream. somehow the person sitting with me became the highlight.
+
+### R0489
+
+u probably don't realise how many tiny moments from those dates m still carrying around.
+
+### R0490
+
+our date memories are basically 20% actual plans and 80% random moments that make me smile.
+
+### R0491
+
+if i could send one message to past Jayesh, it'd be: bhai, she's not "just a friend". WAKE UP 😭
+
+### R0492
+
+we really went from awkward first-date energy to having an entire collection of inside jokes.
+
+### R0493
+
+u made the beginning of our story so unintentionally funny. thank u for being u.
+
+### R0494
+
+one day we'll revisit those places and probably laugh at how clueless we were.
+
+### R0495
+
+the first date version of me would be shocked to know how much i'd end up liking u.
+
+### R0496
+
+i still think it's cute how some of our favourite memories came from completely ordinary moments.
+
+### R0497
+
+Colaba, Chocolate Heaven, Naturals... places have officially become memory storage devices.
+
+### R0498
+
+u grabbed my arm once and apparently my brain decided to preserve that scene in 4K forever.
+
+### R0499
+
+looking back, the best part of those dates wasn't where we went. it was getting to know u.
+
+### R0500
+
+anyway, if we ever redo those first dates, m promise i'll be slightly less clueless. no guarantees though 😭

@@ -5,14 +5,14 @@
 - **Source file:** `PRAPTI_EXE_Responses_Ordered.md`
 - **Rewritten library:** `PRAPTI_EXE_Responses_Rewritten.md`
 - **Website JSON data:** `src/data/responses.json`
-- **Total responses rewritten & imported:** **421** (`R0001`–`R0071`, `R0101`–`R0450` in ascending order)
+- **Total responses rewritten & imported:** **470** (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0500` in ascending order)
 
 ## Excluded / Absent IDs
 
 | IDs | Reason |
 | --- | --- |
 | `R0072` | Excluded because its source content in `PRAPTI_EXE_Responses_Ordered.md` was visibly incomplete (`INFINITE WHILE LOOP\n\nwhile (Prapti.isCute())`). |
-| `R0073`–`R0100` | Absent in the supplied source file (28 entries); not fabricated. |
+| `R0073`–`R0100`, `R0452` | Absent in the supplied source files; not fabricated. |
 
 ## Editorial & Voice Changes
 

@@ -1,9 +1,9 @@
 # PRAPTI.EXE — Response Library (Natural Hinglish Rewrite)
 
 **Voice:** Jayesh (Natural Hinglish WhatsApp texting style — Roman Hindi + English mixed organically)
-**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0700`)
+**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0750`)
 **Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` & `R0452` (not present in source)
-**Total Valid Responses:** 670
+**Total Valid Responses:** 720
 
 ### R0001
 
@@ -2745,3 +2745,204 @@ I wonder if Tony Stark ever had to pause saving the world just to reply to someo
 ### R0700
 
 anyway, if the world needs saving, call Spider-Man. if u need someone to annoy u, u already know where to find me. 😭
+
+### R0701
+
+I opened my notes to study and somehow ended up thinking about u. academic comeback postponed.
+
+### R0702
+
+tumhara ek message aur meri concentration ne resignation de diya.
+
+### R0703
+
+I need a study partner who actually helps me study. tum toh distraction department ki HOD ho.
+
+### R0704
+
+imagine me studying seriously while my brain randomly goes "I wonder wht she's doing rn."
+
+### R0705
+
+lecture chal rha hai, teacher padha rhe hain, and my brain has opened a completely unrelated tab about u.
+
+### R0706
+
+I have 10 chapters to finish and exactly zero motivation. excellent planning.
+
+### R0707
+
+u can send one message and suddenly my textbook becomes the least interesting thing in the room.
+
+### R0708
+
+studying with u would be 5% studying and 95% "wait, listen to this."
+
+### R0709
+
+I don't procrastinate. I simply give my responsibilities enough time to develop character.
+
+### R0710
+
+madam, pls stop being cute during my study hours. this is an academic emergency 😭
+
+### R0711
+
+my timetable is very organised. unfortunately, my execution has filed for bankruptcy.
+
+### R0712
+
+I sat down to study for one hour. spent 20 minutes arranging stationery and 40 minutes doing absolutely nothing.
+
+### R0713
+
+tumhare saath library jaana would be a terrible idea. we'd get kicked out for laughing.
+
+### R0714
+
+the syllabus is getting longer but somehow my attention span is getting shorter.
+
+### R0715
+
+I have officially reached the stage where even opening the textbook feels like a major achievement.
+
+### R0716
+
+u: "study karo"
+also u: sends something that makes me forget what studying means 😭
+
+### R0717
+
+my brain during exams: remember every random conversation except the actual syllabus.
+
+### R0718
+
+I wish marks were awarded for thinking about studying. topper ban jaata.
+
+### R0719
+
+lectures would be much easier if professors understood that my brain needs a loading screen.
+
+### R0720
+
+tumhari attendance toh meri concentration se zyada consistent hai.
+
+### R0721
+
+I need a personal assistant whose only job is to stop me from checking my phone every 3 minutes.
+
+### R0722
+
+one notification from u and suddenly the textbook has lost all competition.
+
+### R0723
+
+studying is temporary. the screenshots of our conversations are forever. priorities, obviously.
+
+### R0724
+
+I swear my notebook has seen more doodles than actual notes.
+
+### R0725
+
+u should be banned from messaging me during revision. actually no, appeal rejected, continue.
+
+### R0726
+
+my exam preparation has three stages: confidence, confusion and complete acceptance of fate.
+
+### R0727
+
+I read the same paragraph five times and still have no idea wht it said. impressive.
+
+### R0728
+
+tum mujhe padhne bolo and then stay on call. moral support ke naam pe distraction mil jaata hai 😭
+
+### R0729
+
+my brain has unlimited storage for random nonsense and somehow 2GB for important information.
+
+### R0730
+
+I don't need a motivational speaker. I need someone to physically remove my phone during study time.
+
+### R0731
+
+u ever look at the clock while studying and wonder how only 4 minutes have passed? tragic.
+
+### R0732
+
+I opened YouTube for one lecture and somehow ended up watching videos that have absolutely nothing to do with my syllabus.
+
+### R0733
+
+the amount of confidence I have before opening the question paper is honestly inspirational.
+
+### R0734
+
+tumhari wajah se smile aa jaaye toh usse distraction nhi, mental refreshment bolte hain.
+
+### R0735
+
+I can solve complicated problems but deciding whether to study now or after 10 minutes is impossible.
+
+### R0736
+
+my study table is a collection of books, pens, chargers and unresolved academic issues.
+
+### R0737
+
+u can ask me anything while I'm studying. except what I just studied. memory unavailable.
+
+### R0738
+
+I think my textbooks and I need some time apart. the relationship is getting toxic.
+
+### R0739
+
+one day I'll finish studying without getting distracted. today is apparently not that day.
+
+### R0740
+
+tumhare messages are the only notifications I don't consider a productivity threat. mostly.
+
+### R0741
+
+exam hall mein sab yaad aa jaata hai. bas answers ke alawa.
+
+### R0742
+
+I have mastered the art of looking busy while mentally planning what to eat after studying.
+
+### R0743
+
+my brain really said "let's remember that random thing from three weeks ago" instead of the definition I need rn.
+
+### R0744
+
+if overthinking counted as studying, I'd have completed the entire syllabus twice.
+
+### R0745
+
+tum bas ek baar "good luck" bol do and suddenly I'm ready to fight the entire question paper.
+
+### R0746
+
+I need a revision timetable, a motivation boost and approximately 14 business days to recover.
+
+### R0747
+
+the professor said "this is very important" so naturally I forgot to write it down.
+
+### R0748
+
+studying with u would probably be the cutest academic failure ever.
+
+### R0749
+
+I may not have my life completely sorted but at least I know who to message when I need a break.
+
+### R0750
+
+anyway, go study. I'll also study. we'll both pretend we're being productive and compare results later 😭

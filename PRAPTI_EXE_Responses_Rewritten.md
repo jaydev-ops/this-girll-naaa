@@ -1,9 +1,9 @@
 # PRAPTI.EXE — Response Library (Natural Hinglish Rewrite)
 
 **Voice:** Jayesh (Natural Hinglish WhatsApp texting style — Roman Hindi + English mixed organically)
-**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0650`)
+**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0700`)
 **Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` & `R0452` (not present in source)
-**Total Valid Responses:** 620
+**Total Valid Responses:** 670
 
 ### R0001
 
@@ -2545,3 +2545,203 @@ I hope u know that whenever I find something ridiculously funny, sending it to u
 ### R0650
 
 anyway, send me another song. I'll listen properly. unless it's 9 minutes long. then we need to talk. 😭
+
+### R0651
+
+u know, if I had Tony Stark's money, I'd still spend half of it finding ways to annoy u.
+
+### R0652
+
+Spider-Man saves New York. I save u from having to choose what to watch. equally important responsibilities.
+
+### R0653
+
+imagine me getting bitten by a radioactive spider and still being unable to act normal around u 😭
+
+### R0654
+
+with great power comes great responsibility. with great girlfriend comes unlimited bakchodi.
+
+### R0655
+
+Tony Stark had an AI assistant. I have u. honestly, who's more powerful?
+
+### R0656
+
+I don't need an Iron Man suit. bas tumhare saamne thoda confidence download ho jaaye.
+
+### R0657
+
+Peter Parker had to hide his identity. I have to hide how much I smile at ur messages.
+
+### R0658
+
+if I disappear, check the nearest rooftop. probably trying to recreate a Spider-Man scene.
+
+### R0659
+
+u can be my MJ. I'll handle the awkward superhero entrance. deal? 😭
+
+### R0660
+
+Tony Stark built an entire suit of armour. I can't even build a proper argument against u.
+
+### R0661
+
+Your Name is beautiful but imagine if we swapped bodies. tum meri coding assignments dekhke wapas bhaag jaogi.
+
+### R0662
+
+if we woke up in each other's bodies, I'd spend the first hour checking ur phone wallpaper. priorities.
+
+### R0663
+
+anime logic: one dramatic speech and the entire universe changes. me logic: one smile from u and my day changes.
+
+### R0664
+
+I would survive an anime villain arc but probably lose to ur "acha thik hai" 😭
+
+### R0665
+
+Hell's Paradise is intense. meanwhile my biggest survival challenge is keeping a straight face while teasing u.
+
+### R0666
+
+if life had anime openings, our random moments would get the most unnecessary dramatic music.
+
+### R0667
+
+imagine us as anime characters. I'd be the one doing something stupid while u question every decision.
+
+### R0668
+
+u'd definitely be the main character. I'd just be the suspiciously overpowered side character.
+
+### R0669
+
+Tony Stark: genius billionaire. Jayesh: guy who thinks he's funny because Prapti laughed once.
+
+### R0670
+
+I need JARVIS to remind me of important things. like when to stop teasing u. actually, don't remind me.
+
+### R0671
+
+Spider-Man has web shooters. I have absolutely no plan but somehow still swing into every situation.
+
+### R0672
+
+u know wht, I'd rather have Tony Stark's confidence than his bank balance. okay fine, both.
+
+### R0673
+
+if I had an arc reactor, I'd still need charging after one long conversation with u.
+
+### R0674
+
+tum villain hoti toh bhi I'm probably asking "acha but snacks kaha hain?" 😭
+
+### R0675
+
+anime characters train for years. I train daily to become slightly less annoying. results pending.
+
+### R0676
+
+I can explain the entire Spider-Man multiverse but ask me why I like u and suddenly no words.
+
+### R0677
+
+imagine Tony Stark seeing our conversations. he'd probably shut down the entire system.
+
+### R0678
+
+one day I'll invent something useful. until then, please accept this collection of nonsense.
+
+### R0679
+
+u and me in an anime: 10 episodes of teasing before either of us admits anything.
+
+### R0680
+
+I don't need a superhero origin story. meri origin story toh tumhari bakbak sunne se shuru hoti hai.
+
+### R0681
+
+if we were in Your Name, I'd probably spend the entire movie trying to figure out where u are.
+
+### R0682
+
+the emotional damage from anime is real. but tumhara teasing usse bhi zyada consistent hai.
+
+### R0683
+
+I'd fight an anime villain but I'd still let u win an argument. strategic decision.
+
+### R0684
+
+Spider-Man's biggest enemy is usually a villain. mine is trying not to laugh when u say something random.
+
+### R0685
+
+I swear Tony Stark would call me an idiot and then ask why I'm smiling at my phone.
+
+### R0686
+
+u get one superpower. choose carefully. and no, reading my mind is not allowed.
+
+### R0687
+
+if I could teleport like an anime character, I'd still probably arrive late because I'd get distracted.
+
+### R0688
+
+our relationship needs an anime title. "Two Idiots and an Unreasonable Amount of Bakchodi."
+
+### R0689
+
+I could watch Spider-Man for the hundredth time and still find new things. kinda like discovering new ways to tease u.
+
+### R0690
+
+Tony Stark had Pepper. Peter had MJ. I have a girl who can make me forget wht I was saying.
+
+### R0691
+
+u'd probably roast my superhero costume before I even got to save the city 😭
+
+### R0692
+
+if I become Iron Man, ur first question better not be "kitna kharcha hua?"
+
+### R0693
+
+imagine us watching an anime together. I'd be explaining the plot while u ask questions I can't answer.
+
+### R0694
+
+anime villains have complicated backstories. mine is just that I wanted to impress u and got distracted.
+
+### R0695
+
+I don't need the infinity stones. tumhara ek "good boy" and my entire system is restored.
+
+### R0696
+
+if life gives me a superhero suit, I'm putting ur initials somewhere. subtle branding.
+
+### R0697
+
+u can be the brains of the operation. I'll be the person asking "wait, what's the plan?"
+
+### R0698
+
+the multiverse probably has infinite versions of me, but I bet all of them are equally obsessed with annoying u.
+
+### R0699
+
+I wonder if Tony Stark ever had to pause saving the world just to reply to someone. priorities, sir.
+
+### R0700
+
+anyway, if the world needs saving, call Spider-Man. if u need someone to annoy u, u already know where to find me. 😭

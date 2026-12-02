@@ -1,9 +1,9 @@
 # PRAPTI.EXE — Response Library (Natural Hinglish Rewrite)
 
 **Voice:** Jayesh (Natural Hinglish WhatsApp texting style — Roman Hindi + English mixed organically)
-**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0250`, `R0301`–`R0400`)
-**Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` & `R0251`–`R0300` (not present in source)
-**Total Valid Responses:** 321
+**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0400`)
+**Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` (not present in source)
+**Total Valid Responses:** 371
 
 ### R0001
 
@@ -947,6 +947,207 @@ tune officially collect kr liye h:
 - 1 MyLove
 - 1 Lobster
 aur haa yeh saato ek hi idiot h
+
+### R0251
+
+bro that girl really heard her name and went straight into school mode 😭
+
+### R0252
+
+"Present ma'am" at McDonald's is crazy work. m still not over it.
+
+### R0253
+
+imagine just trying to have a normal day and accidentally giving attendance at McDonald's 😭
+
+### R0254
+
+us laughing about that girl while trying to act normal was a whole separate comedy show.
+
+### R0255
+
+yrr the way she got flustered and said "Present ma'am" 😭 HOW DO U EVEN COME UP WITH THAT.
+
+### R0256
+
+McDonald's really gave us burgers AND free entertainment that day.
+
+### R0257
+
+that girl probably forgot the whole thing but hum dono ne toh uska scene permanent memory mein save krliya.
+
+### R0258
+
+i swear one random "Present ma'am" gave us enough material to joke about for ages.
+
+### R0259
+
+u remember how we just kept going back to that moment and laughing again 😭
+
+### R0260
+
+bro was answering attendance while we were mentally giving her a standing ovation.
+
+### R0261
+
+naam kisi aur ka call hua tha and response aisa aaya jaise principal ne surprise test le liya ho.
+
+### R0262
+
+the fact that we both found the exact same thing hilarious. elite comedy compatibility.
+
+### R0263
+
+m convinced that McDonald's visit came with a hidden comedy subscription.
+
+### R0264
+
+"Present ma'am" has officially become one of those jokes jisko context ke bina explain bhi nhi kr sakte 😭
+
+### R0265
+
+u and me trying not to laugh after that was probably funnier than the actual incident.
+
+### R0266
+
+that girl: gets called by name
+also that girl: "Present ma'am."
+
+### R0267
+
+i still randomly remember that moment and start smiling like an idiot. thanks for that memory.
+
+### R0268
+
+uss din hum khana khaane gaye the ya kisi school ki attendance ceremony mein? 😭
+
+### R0269
+
+one random girl accidentally created an inside joke for two people. iconic.
+
+### R0270
+
+the way we kept making jokes about it... she unknowingly became the main character of our McDonald's visit.
+
+### R0271
+
+i think we laughed more about that one response than the actual conversation we were having.
+
+### R0272
+
+"Present ma'am" 😭 yrr bas, m can hear it in my head again.
+
+### R0273
+
+u know a moment is funny when both of us keep bringing it up even after the moment is over.
+
+### R0274
+
+that girl had no idea ki uske ek response pe humari itni comedy chalne wali hai.
+
+### R0275
+
+McDonald's should honestly add "Present ma'am" to the menu. apparently it's our favourite item.
+
+### R0276
+
+we really sat there and turned a random person's awkward moment into a whole comedy special 😭
+
+### R0277
+
+i love how we don't even need planned jokes. kabhi kabhi bas ek random incident enough hota hai.
+
+### R0278
+
+the original moment was funny, but uske baad humara baar baar uspe hasna was even better.
+
+### R0279
+
+if someone asks what happened at McDonald's, there's a 90% chance we'll end up discussing that "Present ma'am" incident.
+
+### R0280
+
+that girl accidentally gave us a memory. madam, wherever u are, thank u for ur contribution 😭
+
+### R0281
+
+ek naam call hua, ek attendance mili, aur hum dono ko lifetime ka joke mil gaya.
+
+### R0282
+
+i can literally imagine us bringing this up again and laughing for absolutely no reason.
+
+### R0283
+
+u know wht, that incident deserves more recognition than half the movies released this year.
+
+### R0284
+
+the way one unexpected "Present ma'am" can completely derail a McDonald's outing.
+
+### R0285
+
+hum dono ka sense of humour bhi na. kisi aur ka attendance moment aur humara entertainment 😭
+
+### R0286
+
+i wonder how many times we've repeated that line since then. definitely not a normal number.
+
+### R0287
+
+the funniest part is that we both immediately understood why it was so funny. no explanation needed.
+
+### R0288
+
+that random girl unknowingly became a recurring character in our conversations.
+
+### R0289
+
+imagine us explaining this to someone: "so basically, a girl said present ma'am..." and then laughing before finishing the story.
+
+### R0290
+
+honestly, random moments like these are why i love our completely unnecessary conversations.
+
+### R0291
+
+i bet if someone says "Present ma'am" near us, we'll both remember McDonald's instantly 😭
+
+### R0292
+
+that poor girl was having her moment and hum dono were having the time of our lives.
+
+### R0293
+
+u laughing with me about the most random things is genuinely one of my favourite things.
+
+### R0294
+
+no script, no planning, no setup. just one girl and the most unexpected attendance response ever.
+
+### R0295
+
+this is the kind of inside joke that sounds so stupid until u were actually there 😭
+
+### R0296
+
+m pretty sure we could bring up that incident after 10 years and still start laughing.
+
+### R0297
+
+we went to McDonald's for food and came back with an entire new comedy reference.
+
+### R0298
+
+"Present ma'am" — two words. one incident. unlimited teasing material.
+
+### R0299
+
+i think the best part wasn't even the incident itself, it was having u there to laugh about it with.
+
+### R0300
+
+anyway, shoutout to that random girl for accidentally giving us one of our funniest shared memories. 😭
 
 ### R0301
 

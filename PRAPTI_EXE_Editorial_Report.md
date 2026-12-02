@@ -16,7 +16,7 @@
 
 ## Editorial & Voice Changes
 
-- Replaced repetitive AI/announcement framing (`BREAKING NEWS`, `The X Department`, `Authorities have confirmed`, `The investigation has been suspended`, `Jayesh.exe has crashed`) with Jayesh's natural WhatsApp texting voice (casual, playful, deadpan sarcasm, affectionate, slightly chaotic, natural Hinglish where it fits).
+- Rewrote all 221 entries into **natural Hinglish** (Roman-script Hindi + English mixed organically within sentences, using Jayesh's actual WhatsApp abbreviations and rhythm: `u`, `ur`, `ik`, `idk`, `rn`, `cus`, `thn`, `wht`, `sm`, `smtg`, `yk`, `ofc`, `fr`, `btw`, `tbh`, `nhi`, `haa`, `toh`, `kya`, `kyu`/`kyun`, `kr`, `rhi`, `hai`/`h`, `m`, `hu`, `mt`, `bht`, `abhi`, `baadme`, `pehle`, `yrr`, `arre`, `acha`, `waise`, `bass`, `itta`, `kaise`, `kaha`).
 - Preserved all original response IDs, ascending order, core comedic premises, nicknames (`Sleepyhead`, `Babyy`, `KittyCat`, `Wifey`, `Penguin`, `Princess`, `Malkin`, `My gurl`, `MyGuy`, `Husband`, `Kiddo`, `Lobster`), and inside jokes (Colaba garden, Chocolate Heaven, Naturals ice cream, Maggi, Ujash PR, sneaky calls, headphones, "I do like you... as a friend", "hehe", Mumbai, etc.).
 - Removed stray category subtitle lines that were accidentally appended to the end of `R0050`, `R0060`, `R0070`, `R0110`, `R0120`, `R0130`, `R0140`, `R0150`, `R0160`, `R0170`, `R0180`, `R0190`, `R0200`, `R0210`, `R0220`, `R0230`, and `R0240` in the original source.
 

@@ -1,9 +1,9 @@
 # PRAPTI.EXE — Response Library (Natural Hinglish Rewrite)
 
 **Voice:** Jayesh (Natural Hinglish WhatsApp texting style — Roman Hindi + English mixed organically)
-**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0500`)
+**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0550`)
 **Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` & `R0452` (not present in source)
-**Total Valid Responses:** 470
+**Total Valid Responses:** 520
 
 ### R0001
 
@@ -1944,3 +1944,203 @@ looking back, the best part of those dates wasn't where we went. it was getting 
 ### R0500
 
 anyway, if we ever redo those first dates, m promise i'll be slightly less clueless. no guarantees though 😭
+
+### R0501
+
+Ujash PR really had no idea what it was starting 😭
+
+### R0502
+
+imagine joining an event and accidentally finding ur favourite person there. unexpected side quest.
+
+### R0503
+
+m went there for PR duties. apparently life had a completely different agenda.
+
+### R0504
+
+Ujash ka actual highlight toh event nahi, uske baad ki story nikli.
+
+### R0505
+
+who knew ek event se itni saari bakchodi ka origin story ban jayegi.
+
+### R0506
+
+u were just another person at Ujash and now look at us. plot development went crazy.
+
+### R0507
+
+i genuinely didn't expect one event to become such an important little chapter.
+
+### R0508
+
+imagine telling past me ki Ujash wali girl is gonna become this important. he'd probably laugh.
+
+### R0509
+
+college events: 10% planning, 20% chaos, 70% unexpected plot twists.
+
+### R0510
+
+Ujash PR department deserves a bonus. recruitment kaafi successful tha 😭
+
+### R0511
+
+m still impressed by how casually our story started. no dramatic entry, bas normal conversations.
+
+### R0512
+
+one event, a few conversations and suddenly someone occupies an unreasonable amount of brain space.
+
+### R0513
+
+tumse pehli baar baat hui thi and m had no clue kitni bakchodi aage hone wali hai.
+
+### R0514
+
+Ujash was basically the pilot episode. nobody knew the series was getting renewed.
+
+### R0515
+
+the event ended but apparently the consequences were permanent 😭
+
+### R0516
+
+m should probably send Ujash a thank-you note. kaafi useful introduction karwaya tha.
+
+### R0517
+
+remember how random our first conversations were? ab unhi conversations ke references chal rhe hain.
+
+### R0518
+
+from event people to having our own collection of inside jokes. not a bad upgrade.
+
+### R0519
+
+Ujash ke baad kaafi kuch change hua, except meri tumhe tease krne ki habit.
+
+### R0520
+
+who needs a movie introduction when real life gives u an Ujash origin story?
+
+### R0521
+
+m wonder if anyone at that event would've guessed ki humari itni lambi story banegi.
+
+### R0522
+
+u entered the storyline through PR and somehow became the main character. suspicious.
+
+### R0523
+
+that event had no business being this memorable. seriously.
+
+### R0524
+
+imagine going back to Ujash and seeing our past selves. kitne clueless lagte honge 😭
+
+### R0525
+
+the best part of that whole event was something that wasn't even on the schedule.
+
+### R0526
+
+u know wht's funny? ek normal event ki wajah se ab mere paas itni random memories hain.
+
+### R0527
+
+Ujash: event management. Me: accidentally developing a favourite person.
+
+### R0528
+
+tumhari first impression se lekar ab tak ka character development kaafi interesting raha hai.
+
+### R0529
+
+i think Ujash deserves a permanent mention in our personal history books.
+
+### R0530
+
+m went in expecting an event and came out with a person worth remembering. fair trade.
+
+### R0531
+
+college life mein assignments ke alawa bhi kuch useful hua tha. Ujash is proof 😭
+
+### R0532
+
+event ke time pe toh bas baat ho rhi thi. baad mein pata chala ki ye toh proper storyline hai.
+
+### R0533
+
+u really became one of my favourite unexpected things to come out of college.
+
+### R0534
+
+i wonder how many people have a favourite person whose origin story starts with PR duties 😭
+
+### R0535
+
+Ujash PR resume update: successfully introduced me to my favourite distraction.
+
+### R0536
+
+the funny thing is ki uss time hum dono ko idea bhi nhi tha ki itna kuch yaad reh jayega.
+
+### R0537
+
+one day we'll probably tell someone how we met and then get distracted laughing at all the details.
+
+### R0538
+
+u made a random college event feel like the beginning of something worth keeping.
+
+### R0539
+
+m still claiming Ujash was the best event purely because of its unexpected side effects.
+
+### R0540
+
+college mein itne log milte hain, but somehow ek hi person ki conversations yaad reh jaati hain.
+
+### R0541
+
+imagine if i had skipped Ujash. kitni bakchodi miss ho jaati meri 😭
+
+### R0542
+
+u and me being part of the same event was a surprisingly good decision by the universe.
+
+### R0543
+
+Ujash memories are proof ki kabhi kabhi best things happen without planning.
+
+### R0544
+
+m can't even look at the word PR without remembering how this whole thing started.
+
+### R0545
+
+from random event conversations to random daily conversations. consistency dekho humari.
+
+### R0546
+
+u were one of the unexpected highlights of that whole college chapter.
+
+### R0547
+
+honestly, if Ujash had a feedback form, i'd give it five stars and write "met someone cool."
+
+### R0548
+
+the event was temporary, the inside jokes are apparently on a lifetime subscription.
+
+### R0549
+
+i love how a random beginning can turn into a memory u keep coming back to.
+
+### R0550
+
+anyway, shoutout to Ujash PR. tumse milwa diya, ab baaki bakchodi hum sambhaal lenge 😭

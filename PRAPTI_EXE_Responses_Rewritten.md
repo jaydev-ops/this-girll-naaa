@@ -1,9 +1,9 @@
 # PRAPTI.EXE — Response Library (Natural Hinglish Rewrite)
 
 **Voice:** Jayesh (Natural Hinglish WhatsApp texting style — Roman Hindi + English mixed organically)
-**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0900`)
+**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0950`)
 **Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` & `R0452` (not present in source)
-**Total Valid Responses:** 870
+**Total Valid Responses:** 920
 
 ### R0001
 
@@ -3546,3 +3546,203 @@ I may not be the most normal person in ur life, but at least boredom isn't getti
 ### R0900
 
 final announcement: ur boyfriend remains professionally unserious, unnecessarily affectionate and completely unavailable for normal behaviour. 😭
+
+### R0901
+
+madam ka mood samajhna is a full-time job. unfortunately, I enjoy the employment.
+
+### R0902
+
+u have two settings: extremely cute and extremely difficult. sometimes both simultaneously.
+
+### R0903
+
+Sleepyhead ka sleep schedule dekhke even the night owls are concerned 😭
+
+### R0904
+
+I swear tumhara "5 more minutes" deserves its own calendar system.
+
+### R0905
+
+u can be half asleep and still find the energy to tease me. impressive dedication.
+
+### R0906
+
+Penguin behaviour detected. waddling around with absolutely no explanation.
+
+### R0907
+
+Princess treatment? madam toh already royal privileges ke saath operate krti hai.
+
+### R0908
+
+I don't think u realise how funny u are when u randomly start acting dramatic.
+
+### R0909
+
+tumhari cute si harkatein aur phir innocent face. very suspicious combination.
+
+### R0910
+
+Sleepyhead.exe has stopped responding. Reason: refused to wake up.
+
+### R0911
+
+u could probably fall asleep during a very interesting conversation. talent hai madam mein.
+
+### R0912
+
+I have accepted that "I'm coming" and "I'm awake" are two very different statements.
+
+### R0913
+
+tumhari expressions ka separate collection banana padega. too much content.
+
+### R0914
+
+sometimes I wonder how one person can be this adorable and this unnecessarily stubborn.
+
+### R0915
+
+madam enters the chat, creates chaos, steals attention and leaves. classic.
+
+### R0916
+
+I feel like Penguin is not a nickname anymore. it's a complete behavioural classification.
+
+### R0917
+
+u say "I'm not sleepy" with the energy of someone who's already mentally in bed.
+
+### R0918
+
+Princess ko royal treatment chahiye but kabhi kabhi princess khud hi cartoon ban jaati hai 😭
+
+### R0919
+
+the way u switch from sweet to sarcastic without even changing ur expression.
+
+### R0920
+
+I don't need a weather forecast. ur expressions already tell me when a dramatic storm is approaching.
+
+### R0921
+
+Sleepyhead's alarm clock deserves a medal for continuing to show up every morning.
+
+### R0922
+
+u can make the most random face and somehow expect me to continue the conversation normally.
+
+### R0923
+
+tumhari bakbak kabhi kabhi itni random hoti hai ki even I need subtitles.
+
+### R0924
+
+I swear u have a hidden talent for making completely ordinary things unnecessarily funny.
+
+### R0925
+
+one minute you're being all sweet, next minute you're roasting me. emotional range dekho.
+
+### R0926
+
+Penguin mode: activated. walking speed: questionable. cuteness: unfortunately unlimited.
+
+### R0927
+
+u know wht, I think ur brain has a secret button labelled "cause chaos".
+
+### R0928
+
+madam ka confidence alag level ka hai. khud galti krogi and mujhe hi dekhegi 😭
+
+### R0929
+
+I could recognise ur sleepy replies even without seeing ur name. the energy is unmistakable.
+
+### R0930
+
+u are living proof that being adorable and being a menace are not mutually exclusive.
+
+### R0931
+
+tumhari random demands sunke kabhi kabhi lagta hai main kisi royal household mein employed hu.
+
+### R0932
+
+I love how u can go from complete silence to 47 messages in approximately 2 minutes.
+
+### R0933
+
+Sleepyhead doesn't need a bedtime routine. she needs a negotiation team.
+
+### R0934
+
+u have this special ability to make me laugh when I'm trying very hard to be serious.
+
+### R0935
+
+madam ka "acha" can mean approximately 47 different things. interpretation skills required.
+
+### R0936
+
+I think ur personality has too many tabs open and none of them are labelled.
+
+### R0937
+
+tumhari innocence ka level depends entirely on whether I've caught u doing something mischievous.
+
+### R0938
+
+I don't know how u manage to be this unpredictable. honestly, impressive work.
+
+### R0939
+
+u could probably win an argument using just facial expressions. words optional.
+
+### R0940
+
+sometimes u behave like a tiny penguin who has been given unlimited internet access.
+
+### R0941
+
+I have a theory that u secretly enjoy making me confused. evidence is overwhelming.
+
+### R0942
+
+madam ka reply kabhi 2 seconds mein aata hai, kabhi 2 business days mein. no middle ground.
+
+### R0943
+
+u don't need to be funny intentionally. ur normal behaviour is already suspicious enough 😭
+
+### R0944
+
+Sleepyhead's favourite activity: saying she's tired and then continuing to scroll.
+
+### R0945
+
+I could write an entire book about ur random habits. volume one would already be too long.
+
+### R0946
+
+tumhari smile dekhke lagta hai koi toh shararat chal rhi hai. I know that expression.
+
+### R0947
+
+I hope u never lose that ability to turn a boring moment into something funny.
+
+### R0948
+
+Princess, Penguin, Sleepyhead... honestly ur nickname collection needs its own identity crisis support group.
+
+### R0949
+
+u are genuinely one of the funniest combinations of sweetness, sarcasm and complete nonsense.
+
+### R0950
+
+anyway, stay exactly this weird. the world has enough normal people already. ❤️

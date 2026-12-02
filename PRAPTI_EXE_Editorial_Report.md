@@ -30,3 +30,12 @@
 
 - `src/data/responses.json` was generated directly from `PRAPTI_EXE_Responses_Rewritten.md` via `node scripts/import-responses.mjs`.
 - Every ID (`221` total) and exact `text` string in `src/data/responses.json` matches `PRAPTI_EXE_Responses_Rewritten.md` character-for-character, verified by `npm run validate:responses` and a direct Markdown-vs-JSON equality check.
+
+## Language Consistency Audit (First-Person Pronouns)
+
+- Audited all `520` responses in `PRAPTI_EXE_Responses_Rewritten.md` and `src/data/responses.json` (plus `PRAPTI_EXE_Responses_Ordered.md`, which had `0` occurrences).
+- Corrected `85` entries containing standalone `m` used as a first-person pronoun:
+  - Replaced with `main` in Hindi/Hinglish clause contexts (`R0001`–`R0248`, `R0372`, `R0379`, `R0391`).
+  - Replaced with `I` / `I'm` in English clause contexts (`R0252`–`R0544`).
+- Preserved `R0306` (`"M word"`, referring to "Marriage") untouched.
+- Preserved all response IDs, ascending order, Hinglish structure, abbreviations (`u`, `ur`, `ik`, `idk`, `rn`, `cus`, etc.), emojis, and jokes.

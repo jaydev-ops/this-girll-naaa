@@ -1,9 +1,9 @@
 # PRAPTI.EXE — Response Library (Natural Hinglish Rewrite)
 
 **Voice:** Jayesh (Natural Hinglish WhatsApp texting style — Roman Hindi + English mixed organically)
-**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0850`)
+**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0900`)
 **Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` & `R0452` (not present in source)
-**Total Valid Responses:** 820
+**Total Valid Responses:** 870
 
 ### R0001
 
@@ -3346,3 +3346,203 @@ I want the big adventures with u, but honestly the small everyday moments sound 
 ### R0850
 
 anyway, future HOME project is approved. budget, location and furniture pending. bakchodi already guaranteed. 😭❤️
+
+### R0851
+
+breaking news: I have successfully survived another day of being absolutely obsessed with annoying u.
+
+### R0852
+
+excuse me, I would like to formally complain. tum itni cute kyun ho? very inconvenient.
+
+### R0853
+
+I was having a peaceful day until my brain decided to replay ur smile in 4K.
+
+### R0854
+
+attention please. ur boyfriend has entered the room. applause is optional but highly encouraged.
+
+### R0855
+
+I don't want to be dramatic but one "hmm" from u and I'm preparing a 17-page investigation.
+
+### R0856
+
+yrr meri izzat ka kya hoga. tumhare saamne toh main ekdum cartoon ban jaata hu 😭
+
+### R0857
+
+I would like everyone to know that I am a very serious person. please ignore all previous evidence.
+
+### R0858
+
+madam, aapke saamne meri saari acting skills fail ho jaati hain. refund chahiye.
+
+### R0859
+
+this is a public service announcement: smiling at ur phone for no reason is now my full-time occupation.
+
+### R0860
+
+I have decided to be mature today. unfortunately, the decision has been rejected by management.
+
+### R0861
+
+breaking: local boy tries to act cool. fails immediately after receiving one cute message.
+
+### R0862
+
+I am not clingy. I simply believe in excellent customer service and frequent communication.
+
+### R0863
+
+tum mujhe ignore nhi kr rhi, obviously tum bas apne thoughts ko organise kr rhi ho. case closed.
+
+### R0864
+
+urgent update: I miss u. no further questions will be entertained.
+
+### R0865
+
+I deserve an award for the amount of nonsense I confidently say in front of u.
+
+### R0866
+
+today I woke up and chose peace. then I remembered I can annoy u.
+
+### R0867
+
+excuse me, my brain would like to know why ur name is appearing in approximately 90% of its thoughts.
+
+### R0868
+
+I have no enemies. except the alarm clock, slow internet and the distance between us.
+
+### R0869
+
+madam, kindly stop being adorable. I have important nonsense to attend to.
+
+### R0870
+
+I am officially announcing that today's agenda includes absolutely nothing productive. thank u for ur cooperation.
+
+### R0871
+
+tumhari ek smile ke liye itna overacting karna padta hai. difficult job, excellent benefits.
+
+### R0872
+
+I was born to be a responsible adult but unfortunately my personality had other plans.
+
+### R0873
+
+if being annoying was an Olympic sport, I'd still somehow ask u to be my coach.
+
+### R0874
+
+breaking news: boyfriend caught smiling at phone. claims he was reading something funny. evidence suggests otherwise.
+
+### R0875
+
+I would like to thank u for being patient with my nonsense. the subscription renews automatically.
+
+### R0876
+
+yeh jo main itna innocent dikhta hu na, please don't investigate further.
+
+### R0877
+
+I have prepared a very serious speech. unfortunately, the topic is how cute u are.
+
+### R0878
+
+madam ka ek message aata hai and suddenly this gentleman forgets all his responsibilities. tragic.
+
+### R0879
+
+I am not overreacting. I am simply reacting with the appropriate amount of unnecessary enthusiasm.
+
+### R0880
+
+attention everyone: today's boyfriend performance will include 3 jokes, 2 bad decisions and unlimited confidence.
+
+### R0881
+
+tumhare saamne cool banne ka plan tha. abhi tak execution pending hai.
+
+### R0882
+
+I have decided to retire from being dramatic. retirement lasted approximately 11 seconds.
+
+### R0883
+
+if u ever wonder wht I'm doing, there's a reasonable chance I'm thinking of some random way to bother u.
+
+### R0884
+
+my lawyer has advised me not to comment on the allegations that I'm too fond of u.
+
+### R0885
+
+I demand compensation for the number of times you've made me smile at my phone like an idiot.
+
+### R0886
+
+madam, I hope u understand that being this adorable without a warning label is dangerous.
+
+### R0887
+
+I came, I saw, I made a completely unnecessary comment. another successful day.
+
+### R0888
+
+my confidence level is 100 until u look directly at me. thn it's over.
+
+### R0889
+
+tumhari teasing ka jawab dene ke liye main mentally prepared tha. emotionally? absolutely not.
+
+### R0890
+
+I would like to announce that I am currently accepting compliments. cash, UPI and affection accepted.
+
+### R0891
+
+I don't need attention. I just need u to notice this extremely important message about absolutely nothing.
+
+### R0892
+
+today's forecast: 100% chance of me saying something stupid and then pretending it was intentional.
+
+### R0893
+
+I am a limited edition. unfortunately, the manufacturer forgot to remove a few bugs.
+
+### R0894
+
+tum mujhe itna tease krti ho ki ab main apni complaints bhi smile krke karta hu.
+
+### R0895
+
+I have a very important question. actually I've forgotten it because u distracted me.
+
+### R0896
+
+official boyfriend report: still cute, still annoying, still waiting for his next opportunity to tease madam.
+
+### R0897
+
+I promise to be less dramatic tomorrow. this statement is not legally binding.
+
+### R0898
+
+if u think I'm being extra, just remember this is the reduced version.
+
+### R0899
+
+I may not be the most normal person in ur life, but at least boredom isn't getting a chance.
+
+### R0900
+
+final announcement: ur boyfriend remains professionally unserious, unnecessarily affectionate and completely unavailable for normal behaviour. 😭

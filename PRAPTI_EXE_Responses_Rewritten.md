@@ -1,9 +1,9 @@
 # PRAPTI.EXE — Response Library (Natural Hinglish Rewrite)
 
 **Voice:** Jayesh (Natural Hinglish WhatsApp texting style — Roman Hindi + English mixed organically)
-**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0550`)
+**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0600`)
 **Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` & `R0452` (not present in source)
-**Total Valid Responses:** 520
+**Total Valid Responses:** 570
 
 ### R0001
 
@@ -2144,3 +2144,204 @@ i love how a random beginning can turn into a memory u keep coming back to.
 ### R0550
 
 anyway, shoutout to Ujash PR. tumse milwa diya, ab baaki bakchodi hum sambhaal lenge 😭
+
+### R0551
+
+"rukk chk karne de" — the official beginning of every investigation 😭
+
+### R0552
+
+tumhara phone aur tumhara timing. dono ka apna hi schedule hai.
+
+### R0553
+
+sneaky calls ka alag hi thrill tha. bas phone pakdo aur mission start.
+
+### R0554
+
+the way u'd suddenly switch to Insta like we were changing locations during a secret operation.
+
+### R0555
+
+"maa dekhti hogi status parr" 😭 privacy management at its finest.
+
+### R0556
+
+I swear humari calls ke peeche jitni planning hoti thi, utni toh college assignments ke liye bhi nhi hoti.
+
+### R0557
+
+u: "wait"
+also u: disappears into another dimension for 15 minutes.
+
+### R0558
+
+the phone was right there but apparently getting it required a full military operation.
+
+### R0559
+
+sneaky video calls: 10% actual conversation, 90% making sure nobody notices.
+
+### R0560
+
+tumhara "shushhh" automatically tells me ki kuch toh suspicious chal rha hai 😭
+
+### R0561
+
+I love how even a random five-minute call could turn into an entire event.
+
+### R0562
+
+"switch to Insta" — madam's emergency escape route.
+
+### R0563
+
+the amount of times we probably changed apps just to continue the same conversation.
+
+### R0564
+
+u'd say "rukk" and I'd know ki abhi ek mini investigation hone wali hai.
+
+### R0565
+
+phone uthana bhi kabhi kabhi itna difficult hota tha jaise NASA launch approve kr rha ho.
+
+### R0566
+
+our calls had better plot twists than most web series.
+
+### R0567
+
+tumhare ghar ka background noise bhi humari conversations ka permanent supporting cast tha.
+
+### R0568
+
+"save nhi ki hai" — famous last words before another 10 minutes of searching.
+
+### R0569
+
+I genuinely enjoy those random conversations where neither of us has anything important to say.
+
+### R0570
+
+tum bas call pe aa jao, baaki bakchodi toh automatically generate ho jaati hai.
+
+### R0571
+
+the way one notification could make me check my phone like it was an important government update 😭
+
+### R0572
+
+"yeahhh" and three laughing emojis. sometimes that's an entire conversation.
+
+### R0573
+
+I don't think we've ever needed a proper topic to keep talking.
+
+### R0574
+
+u can turn a completely boring evening into a full-time entertainment programme.
+
+### R0575
+
+our conversations have two modes: absolutely random and unnecessarily hilarious.
+
+### R0576
+
+tumhara ek "GOOO!!!!" and suddenly I feel like I've been assigned a mission.
+
+### R0577
+
+sometimes the best part of a call is both of us doing absolutely nothing and still refusing to hang up.
+
+### R0578
+
+I was supposed to do something productive but then your notification arrived. tragic.
+
+### R0579
+
+the phone battery has suffered more than anyone in this relationship 😭
+
+### R0580
+
+u ever notice how we can go from serious conversations to complete nonsense in approximately 2 seconds?
+
+### R0581
+
+"pakk raha hai yaha pe" — and somehow we still manage to continue the conversation.
+
+### R0582
+
+tumhare replies ka timing unpredictable hai but entertainment value consistent hai.
+
+### R0583
+
+I open WhatsApp for one thing and somehow end up rereading our random conversations.
+
+### R0584
+
+the amount of screenshots and random things we send each other. our phones need separate storage plans.
+
+### R0585
+
+"5 min u have" — apparently I run a very strict appointment system 😭
+
+### R0586
+
+u enjoy teasing me and then act surprised when I start teasing u back. wah madam.
+
+### R0587
+
+I could be doing absolutely anything and still somehow get distracted by one message from u.
+
+### R0588
+
+sometimes we don't even need to talk about anything. bas ek dusre ki company kaafi hai.
+
+### R0589
+
+tumhare "hmm" ka meaning decode karne ke liye separate research team chahiye.
+
+### R0590
+
+one thing about us: a simple goodnight can somehow become another 40-minute conversation.
+
+### R0591
+
+I swear our texting habits deserve their own instruction manual. nobody would understand it though.
+
+### R0592
+
+the way u can send one random message and completely change what I was doing.
+
+### R0593
+
+"ofc" — my favourite way of pretending I wasn't waiting for that reply 😭
+
+### R0594
+
+I like how even our most pointless conversations become something worth remembering.
+
+### R0595
+
+tumhara phone mil jaaye toh pehle mujhe hi message krna. important public service announcement.
+
+### R0596
+
+sneaky calls, random messages and unnecessary teasing. honestly, solid entertainment package.
+
+### R0597
+
+I don't need a conversation starter. tumhara naam notification mein dikhna enough hai.
+
+### R0598
+
+sometimes I scroll up through our chats and wonder how we managed to be this unserious.
+
+### R0599
+
+u and me on call: no agenda, no plan, unlimited bakchodi.
+
+### R0600
+
+anyway, if u ever need someone to waste time with professionally, my applications are permanently open. 😭

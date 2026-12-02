@@ -1,9 +1,9 @@
 # PRAPTI.EXE — Response Library (Natural Hinglish Rewrite)
 
 **Voice:** Jayesh (Natural Hinglish WhatsApp texting style — Roman Hindi + English mixed organically)
-**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0400`)
+**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0450`)
 **Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` (not present in source)
-**Total Valid Responses:** 371
+**Total Valid Responses:** 421
 
 ### R0001
 
@@ -1548,3 +1548,203 @@ idk what was more obvious, me liking u or me desperately trying not to make it o
 ### R0400
 
 anyway, just friends. always have been. nothing to see here. MOVE ALONG 😭
+
+### R0401
+
+remember when Maggi ka paani boil hone mein itna time lag rha tha 😭 uss din toh patience ka practical ho gaya tha.
+
+### R0402
+
+we really waited for Maggi like it was a government project. completion date: unknown.
+
+### R0403
+
+Maggi banane gaye the, beech mein pata nhi kitni side quests complete krli 😭
+
+### R0404
+
+the water was taking so long to boil ki mujhe laga Maggi se pehle retirement aa jayegi.
+
+### R0405
+
+u were there and somehow even waiting for Maggi became a whole memory.
+
+### R0406
+
+feeding u Maggi was a very important achievement in my extremely unserious career.
+
+### R0407
+
+madam ko Maggi bhi serve krni padegi? acha ji, aur kuch order hai? 😭
+
+### R0408
+
+i swear Maggi tastes different when someone's stealing bites from ur plate.
+
+### R0409
+
+ek packet Maggi aur itni saari bakchodi. excellent value for money.
+
+### R0410
+
+the way food somehow becomes more interesting when m sharing it with u.
+
+### R0411
+
+tumhe sweets chahiye aur mujhe bas ye samajhna hai ki kitni sweets ko "bas ek aur" bolke justify krogi.
+
+### R0412
+
+sweet tooth toh itna strong hai ki dentist bhi tumse permission lekar advice deta hoga.
+
+### R0413
+
+u and sweets. a love story with absolutely no signs of ending.
+
+### R0414
+
+i was gonna save some for later. then i remembered tum ho. mistake.
+
+### R0415
+
+sharing food with u is easy. getting my share back is a different legal matter.
+
+### R0416
+
+spicy panipuri khaane ka confidence alag level ka hai madam ka 😭
+
+### R0417
+
+tum spicy panipuri enjoy krti ho and m just here respecting ur bravery.
+
+### R0418
+
+pani puri wale bhaiya ko bhi shayad nahi pata ki unke saamne kitni serious food critic baithi hai.
+
+### R0419
+
+one thing about u: food ka topic aaya toh attention automatically 100% ho jaata hai.
+
+### R0420
+
+brownie at Mukesh Patel. bas naam sunke hi brain ne dessert mode activate krdiya.
+
+### R0421
+
+we had brownies and somehow m still more interested in the company than the dessert. suspicious.
+
+### R0422
+
+honestly, brownie share krna is a very serious test of compatibility. no one gets a free pass.
+
+### R0423
+
+u can have the bigger brownie piece. look at me being generous. please appreciate this historic sacrifice.
+
+### R0424
+
+tumhare saath dessert khaate waqt "last bite" ka concept hi disappear ho jaata hai 😭
+
+### R0425
+
+black coffee and litchi soda. our drink choices are giving two completely different personalities.
+
+### R0426
+
+idk how someone can go from sweet cravings to spicy panipuri so effortlessly. range dekho madam ki.
+
+### R0427
+
+u: "bas thoda sa khaungi." also u: somehow involved in 80% of the food.
+
+### R0428
+
+m not saying u steal bites, but my plate has filed a formal complaint.
+
+### R0429
+
+food sharing rules: tumhara food tumhara, mera food bhi apparently tumhara.
+
+### R0430
+
+the most difficult question in life isn't what to eat. it's wht to order when we're both hungry.
+
+### R0431
+
+Maggi ka paani boil hone ka wait karte karte humne probably ek naya civilization establish kr diya tha.
+
+### R0432
+
+u know a meal is memorable when the actual food isn't even the main thing u remember.
+
+### R0433
+
+feeding u was cute. pretending i wasn't enjoying it was the difficult part 😭
+
+### R0434
+
+tumhare liye kuch tasty mil jaaye toh suddenly m the most generous person alive.
+
+### R0435
+
+i have a very simple plan: get food, find u, and let the conversation become completely unrelated.
+
+### R0436
+
+u deserve unlimited desserts. my wallet would like to request a small discussion.
+
+### R0437
+
+tumhare food opinions pe debate krna risky hai. hunger bhi badhegi aur arguments bhi 😭
+
+### R0438
+
+i think we should open a restaurant. menu mein sirf Maggi, brownies and unnecessary conversations.
+
+### R0439
+
+food tastes good. food with u tastes better. yes, m being cheesy. deal with it.
+
+### R0440
+
+tum ek bite maangti ho and suddenly portion control becomes a group activity.
+
+### R0441
+
+Maggi banane ka process: water, waiting, more waiting, bakchodi, finally Maggi.
+
+### R0442
+
+the fact that a simple Maggi moment is still memorable says a lot about how easily u make ordinary things fun.
+
+### R0443
+
+i volunteer as your official dessert supplier. salary negotiable, payment in smiles.
+
+### R0444
+
+u can choose the food. m choosing the company. seems like a fair deal.
+
+### R0445
+
+sometimes i think we should rate our memories by food involved. Maggi episode gets a solid 10/10.
+
+### R0446
+
+madam's food priorities are very clear. pehle dessert, baaki duniya baadme.
+
+### R0447
+
+imagine us arguing over the last bite and then pretending we're mature adults. 😭
+
+### R0448
+
+i don't need a fancy dinner. thoda sa good food and tumhari bakbak is enough.
+
+### R0449
+
+one day we'll probably remember some random snack we shared and start laughing again. that's just how we work.
+
+### R0450
+
+anyway, if there's Maggi, brownies or anything sweet involved, save me a seat. tumhare saath khaana hai. ❤️

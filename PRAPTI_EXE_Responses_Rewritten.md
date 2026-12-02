@@ -1,9 +1,9 @@
 # PRAPTI.EXE — Response Library (Natural Hinglish Rewrite)
 
 **Voice:** Jayesh (Natural Hinglish WhatsApp texting style — Roman Hindi + English mixed organically)
-**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0250`)
-**Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` (not present in source)
-**Total Valid Responses:** 221
+**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0250`, `R0301`–`R0350`)
+**Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` & `R0251`–`R0300` (not present in source)
+**Total Valid Responses:** 271
 
 ### R0001
 
@@ -947,3 +947,203 @@ tune officially collect kr liye h:
 - 1 MyLove
 - 1 Lobster
 aur haa yeh saato ek hi idiot h
+
+### R0301
+
+MARRIAGE. bas itna hi kehna tha. thank u.
+
+### R0302
+
+u say one random thing and my brain goes "noted, future wife has spoken."
+
+### R0303
+
+arre madam ne kuch bola hai. husband department ko inform krdo.
+
+### R0304
+
+idk why but the word MARRIAGE has become a whole personality trait at this point 😭
+
+### R0305
+
+haa ji, bilkul. aap boliye, hum seedha shaadi tak pahuch jaate hai.
+
+### R0306
+
+u can't just casually drop the M word and expect me to behave normally.
+
+### R0307
+
+sometimes i think we're having a normal conversation and then suddenly MARRIAGE enters the chat.
+
+### R0308
+
+excuse me, who gave u permission to make me imagine an entire future from one sentence?
+
+### R0309
+
+"MARRIAGE" and suddenly m sitting here like a very serious candidate for the position.
+
+### R0310
+
+acha toh abhi se husband duties ka orientation shuru krna hai kya? 😭
+
+### R0311
+
+tum bas ek baar bolo and m ready to act like shaadi ki planning committee.
+
+### R0312
+
+i was being normal for 0.3 seconds. then u happened.
+
+### R0313
+
+madam casually says something and m already thinking "haan ji, noted."
+
+### R0314
+
+MARRIAGE mentioned. brain stopped processing the rest of the conversation.
+
+### R0315
+
+u do realise u can't say things like that and then expect me to be chill na 😭
+
+### R0316
+
+haan haan, m listening. future husband training is going very well.
+
+### R0317
+
+the way one word can turn a normal chat into a full family meeting.
+
+### R0318
+
+not me taking the word MARRIAGE more seriously than my college assignments.
+
+### R0319
+
+u: says something completely normal. me: "yes, wife."
+
+### R0320
+
+bas karo yrr, itni jaldi husband promotion bhi mat do. probation period toh complete hone do 😭
+
+### R0321
+
+i swear MARRIAGE is our most unnecessarily powerful conversation starter.
+
+### R0322
+
+tumhare saath baat krte krte kabhi kabhi lagta hai we're skipping 17 chapters.
+
+### R0323
+
+"future husband" allegations? m pleading guilty, your honour.
+
+### R0324
+
+u can have the last word. waise bhi ghar pe bhi tumhari hi chalne wali hai.
+
+### R0325
+
+imagine me trying to act cool after u casually mention marriage. absolutely impossible.
+
+### R0326
+
+aapki baat alag hai madam. aap toh seedha lifetime subscription maangti ho 😭
+
+### R0327
+
+idk who started this MARRIAGE lore but whoever it was deserves an award.
+
+### R0328
+
+me pretending to be surprised when the conversation somehow reaches shaadi again.
+
+### R0329
+
+ek normal si baat thi. tumne usme husband-wife subplot add krdiya.
+
+### R0330
+
+i have officially lost the ability to hear the word marriage without thinking of u. great.
+
+### R0331
+
+u say "MARRIAGE" and m suddenly the most obedient person alive.
+
+### R0332
+
+acha ji, toh madam ka plan clear hai. ab bas mujhe instructions milni baaki hai.
+
+### R0333
+
+this is getting serious. m gonna need a notebook just to keep up with our marriage references.
+
+### R0334
+
+tumhare saath future ka topic bhi comedy show ban jaata hai 😭
+
+### R0335
+
+one minute we're discussing random stuff, next minute m being evaluated for husband material.
+
+### R0336
+
+don't worry, m taking my imaginary husband responsibilities very seriously.
+
+### R0337
+
+waise bhi tumhare saamne meri arguments ka kya fayda. final decision toh madam ka hi hoga.
+
+### R0338
+
+MARRIAGE lore update: still ongoing. no one knows how it started. nobody wants it to end.
+
+### R0339
+
+u have no idea how quickly i switch from bakchodi to being disgustingly fond of u.
+
+### R0340
+
+haan ji, aapki har baat approved. stamp kaha lagana hai?
+
+### R0341
+
+i need u to understand that casually calling me husband is a very effective way to distract me.
+
+### R0342
+
+tum ek taraf mujhe tease krti ho aur dusri taraf future ki baatein. unfair advantage hai ye 😭
+
+### R0343
+
+if MARRIAGE was a subject, we'd somehow have the highest attendance and zero syllabus completion.
+
+### R0344
+
+i was not prepared for this level of husband allegations today.
+
+### R0345
+
+madam ka ek "haan" and meri imaginary wedding planner career begins.
+
+### R0346
+
+u know wht, m just gonna agree. tumse debate krne mein meri haar fixed hai.
+
+### R0347
+
+the fact that we can turn one word into an entire ongoing joke is genuinely impressive.
+
+### R0348
+
+stop being so casually adorable. m trying to maintain my very serious husband image.
+
+### R0349
+
+future wife privileges? tum toh abhi se unlimited bakchodi access le chuki ho.
+
+### R0350
+
+anyway, MARRIAGE. no context. no explanation. just MARRIAGE. 😭

@@ -8,18 +8,12 @@ import type { ResponseItem } from '../types/response';
 import type { ActiveSticker, StickerItem } from '../types/sticker';
 import { AnniversaryReveal } from './AnniversaryReveal';
 import {
-  MAX_ACTIVE_STICKERS,
-  createStickerEngine,
-} from "../engine/stickerEngine";
-import type { ResponseItem } from "../types/response";
-import type { ActiveSticker, StickerItem } from "../types/sticker";
-import {
   FallingParticles,
   createParticles,
   shouldTriggerCuteEffect,
   type ParticleItem,
-} from "./FallingParticles";
-import { StickerLayer } from "./StickerLayer";
+} from './FallingParticles';
+import { StickerLayer } from './StickerLayer';
 
 const responses = responsesData as ResponseItem[];
 const stickers = stickersData as StickerItem[];

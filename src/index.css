@@ -168,3 +168,213 @@ body,
     transform: translate3d(var(--drift-x, 20px), 105vh, 0) rotate(210deg);
   }
 }
+
+
+/* STICKER ATTACK.exe Layer */
+.sticker-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 25;
+}
+
+.sticker-anchor {
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+
+.sticker-item {
+  display: block;
+  width: clamp(68px, 20vw, 136px);
+  height: auto;
+  max-height: clamp(68px, 20vw, 136px);
+  object-fit: contain;
+  opacity: 0;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.22));
+  animation-fill-mode: forwards;
+  will-change: transform, opacity;
+}
+
+.sticker-anim-pop {
+  animation-name: stickerPop;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sticker-anim-bounce {
+  animation-name: stickerBounce;
+  animation-timing-function: ease-out;
+}
+
+.sticker-anim-float {
+  animation-name: stickerFloat;
+  animation-timing-function: ease-in-out;
+}
+
+.sticker-anim-spin-drop {
+  animation-name: stickerSpinDrop;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sticker-anim-peek {
+  animation-name: stickerPeek;
+  animation-timing-function: ease-out;
+}
+
+@keyframes stickerPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.35) rotate(calc(var(--sticker-rotate, 0deg) - 14deg));
+  }
+  16% {
+    opacity: 1;
+    transform: scale(calc(var(--sticker-scale, 1) * 1.12)) rotate(var(--sticker-rotate, 0deg));
+  }
+  26% {
+    transform: scale(var(--sticker-scale, 1)) rotate(var(--sticker-rotate, 0deg));
+  }
+  82% {
+    opacity: 1;
+    transform: scale(var(--sticker-scale, 1)) rotate(var(--sticker-rotate, 0deg));
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.75) translateY(-10px) rotate(var(--sticker-rotate, 0deg));
+  }
+}
+
+@keyframes stickerBounce {
+  0% {
+    opacity: 0;
+    transform: translateY(-42px) scale(0.6) rotate(var(--sticker-rotate, 0deg));
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(6px) scale(var(--sticker-scale, 1)) rotate(var(--sticker-rotate, 0deg));
+  }
+  32% {
+    transform: translateY(-8px) scale(var(--sticker-scale, 1)) rotate(var(--sticker-rotate, 0deg));
+  }
+  44% {
+    transform: translateY(0) scale(var(--sticker-scale, 1)) rotate(var(--sticker-rotate, 0deg));
+  }
+  84% {
+    opacity: 1;
+    transform: translateY(0) scale(var(--sticker-scale, 1)) rotate(var(--sticker-rotate, 0deg));
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.85) rotate(var(--sticker-rotate, 0deg));
+  }
+}
+
+@keyframes stickerFloat {
+  0% {
+    opacity: 0;
+    transform: translateY(18px) scale(0.75) rotate(var(--sticker-rotate, 0deg));
+  }
+  18% {
+    opacity: 1;
+    transform: translateY(0) scale(var(--sticker-scale, 1)) rotate(var(--sticker-rotate, 0deg));
+  }
+  50% {
+    transform: translateY(-14px) scale(var(--sticker-scale, 1)) rotate(calc(var(--sticker-rotate, 0deg) + 6deg));
+  }
+  84% {
+    opacity: 1;
+    transform: translateY(-6px) scale(var(--sticker-scale, 1)) rotate(var(--sticker-rotate, 0deg));
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-22px) scale(0.85) rotate(var(--sticker-rotate, 0deg));
+  }
+}
+
+@keyframes stickerSpinDrop {
+  0% {
+    opacity: 0;
+    transform: scale(0.25) rotate(calc(var(--sticker-rotate, 0deg) - 140deg));
+  }
+  22% {
+    opacity: 1;
+    transform: scale(var(--sticker-scale, 1)) rotate(var(--sticker-rotate, 0deg));
+  }
+  84% {
+    opacity: 1;
+    transform: scale(var(--sticker-scale, 1)) rotate(var(--sticker-rotate, 0deg));
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.75) rotate(calc(var(--sticker-rotate, 0deg) + 25deg));
+  }
+}
+
+@keyframes stickerPeek {
+  0% {
+    opacity: 0;
+    transform: scale(0.85) translateY(24px) rotate(var(--sticker-rotate, 0deg));
+  }
+  18% {
+    opacity: 1;
+    transform: scale(var(--sticker-scale, 1)) translateY(0) rotate(var(--sticker-rotate, 0deg));
+  }
+  82% {
+    opacity: 1;
+    transform: scale(var(--sticker-scale, 1)) translateY(0) rotate(var(--sticker-rotate, 0deg));
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.85) translateY(18px) rotate(var(--sticker-rotate, 0deg));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sticker-item {
+    animation-name: stickerPeek;
+  }
+  .falling-particle {
+    animation-duration: 1800ms !important;
+  }
+}
+
+/* Temporary 7-month anniversary wish */
+.anniversary-wrap {
+  margin-bottom: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+  animation: fadeUp 0.4s ease-out;
+}
+
+.anniversary-pill {
+  background: rgba(230, 30, 46, 0.08);
+  border: 1px solid rgba(230, 30, 46, 0.22);
+  color: #9f1220;
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.15s ease;
+}
+
+.anniversary-pill:hover {
+  background: rgba(230, 30, 46, 0.13);
+}
+
+.anniversary-pill:active {
+  transform: scale(0.97);
+}
+
+.anniversary-note {
+  margin: 0;
+  max-width: 340px;
+  text-align: center;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #57534e;
+  animation: fadeUp 0.25s ease-out;
+}

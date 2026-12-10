@@ -8,7 +8,8 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
-    "validate:responses": "node scripts/validate-responses.mjs"
+    "validate:responses": "node scripts/validate-responses.mjs",
+    "validate:stickers": "node scripts/validate-stickers.mjs"
   },
   "dependencies": {
     "react": "^19.0.0",

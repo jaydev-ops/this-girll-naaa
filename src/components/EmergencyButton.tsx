@@ -1,21 +1,30 @@
 import { useCallback, useMemo, useState } from 'react';
 import responsesData from '../data/responses.json';
+import stickersData from '../data/stickers.json';
 import { createResponseEngine } from '../engine/responseEngine';
+import { MAX_ACTIVE_STICKERS, createStickerEngine } from '../engine/stickerEngine';
 import type { ResponseItem } from '../types/response';
+import type { ActiveSticker, StickerItem } from '../types/sticker';
+import { AnniversaryBanner } from './AnniversaryBanner';
 import {
   FallingParticles,
   createParticles,
   shouldTriggerCuteEffect,
   type ParticleItem,
 } from './FallingParticles';
+import { StickerLayer } from './StickerLayer';
 
 const responses = responsesData as ResponseItem[];
+const stickers = stickersData as StickerItem[];
 
 export function EmergencyButton() {
   const engine = useMemo(() => createResponseEngine(responses), []);
+  const stickerEngine = useMemo(() => createStickerEngine(stickers), []);
+
   const [revealedResponse, setRevealedResponse] = useState<ResponseItem | null>(null);
   const [revealKey, setRevealKey] = useState(0);
   const [particles, setParticles] = useState<ParticleItem[]>([]);
+  const [activeStickers, setActiveStickers] = useState<ActiveSticker[]>([]);
 
   const handlePress = () => {
     const next = engine.nextResponse();
@@ -26,11 +35,33 @@ export function EmergencyButton() {
 
     if (shouldTriggerCuteEffect(next.currentResponse.text)) {
       setParticles(createParticles(Date.now()));
+      return;
+    }
+
+    const spawned = stickerEngine.maybeTriggerForClick(next.totalClicks);
+    if (spawned.length > 0) {
+      setActiveStickers((prev) => [...prev, ...spawned].slice(-MAX_ACTIVE_STICKERS));
     }
   };
 
   const handleParticlesDone = useCallback(() => {
     setParticles([]);
+  }, []);
+
+  const handleStickerExpire = useCallback((instanceId: number) => {
+    setActiveStickers((prev) => prev.filter((s) => s.instanceId !== instanceId));
+  }, []);
+
+  const handleStickerBroken = useCallback(
+    (instanceId: number, stickerId: string) => {
+      stickerEngine.markBroken(stickerId);
+      setActiveStickers((prev) => prev.filter((s) => s.instanceId !== instanceId));
+    },
+    [stickerEngine],
+  );
+
+  const handleCelebrateAnniversary = useCallback(() => {
+    setParticles(createParticles(Date.now()));
   }, []);
 
   return (
@@ -39,7 +70,17 @@ export function EmergencyButton() {
         <FallingParticles particles={particles} onDone={handleParticlesDone} />
       )}
 
+      {activeStickers.length > 0 && (
+        <StickerLayer
+          stickers={activeStickers}
+          onExpire={handleStickerExpire}
+          onBroken={handleStickerBroken}
+        />
+      )}
+
       <div className="center-stack">
+        <AnniversaryBanner onCelebrate={handleCelebrateAnniversary} />
+
         <button
           type="button"
           className="press-me-button"

@@ -1,12 +1,20 @@
 import { useCallback, useMemo, useState } from 'react';
+import anniversaryMessagesData from '../data/anniversary-messages.json';
 import responsesData from '../data/responses.json';
 import stickersData from '../data/stickers.json';
-import { isAnniversaryToday } from '../engine/anniversary';
+import {
+  getAnniversaryCycleKey,
+  getAnniversaryHeadline,
+  isAnniversaryToday,
+} from '../engine/anniversary';
+import {
+  createAnniversaryEngine,
+  type AnniversaryMessage,
+} from '../engine/anniversaryEngine';
 import { createResponseEngine } from '../engine/responseEngine';
 import { MAX_ACTIVE_STICKERS, createStickerEngine } from '../engine/stickerEngine';
 import type { ResponseItem } from '../types/response';
 import type { ActiveSticker, StickerItem } from '../types/sticker';
-import { AnniversaryReveal } from './AnniversaryReveal';
 import {
   FallingParticles,
   createParticles,
@@ -17,29 +25,42 @@ import { StickerLayer } from './StickerLayer';
 
 const responses = responsesData as ResponseItem[];
 const stickers = stickersData as StickerItem[];
+const anniversaryMessages = anniversaryMessagesData as AnniversaryMessage[];
 
 export function EmergencyButton() {
   const engine = useMemo(() => createResponseEngine(responses), []);
   const stickerEngine = useMemo(() => createStickerEngine(stickers), []);
-
-  const [revealedResponse, setRevealedResponse] = useState<ResponseItem | null>(
-    null,
+  const anniversaryEngine = useMemo(
+    () => createAnniversaryEngine(anniversaryMessages, getAnniversaryCycleKey()),
+    [],
   );
+
+  const [revealedText, setRevealedText] = useState<string | null>(null);
+  const [anniversaryHeadline, setAnniversaryHeadline] = useState<string | null>(null);
   const [revealKey, setRevealKey] = useState(0);
   const [particles, setParticles] = useState<ParticleItem[]>([]);
   const [activeStickers, setActiveStickers] = useState<ActiveSticker[]>([]);
-  const [showAnniversary, setShowAnniversary] = useState(false);
 
   const handlePress = () => {
-    if (isAnniversaryToday()) {
-      setShowAnniversary(true);
+    if (isAnniversaryToday() && anniversaryMessages.length > 0) {
+      const next = anniversaryEngine.nextMessage();
+      if (!next.currentMessage) return;
+
+      setAnniversaryHeadline(getAnniversaryHeadline());
+      setRevealedText(next.currentMessage.text);
+      setRevealKey((k) => k + 1);
+
+      if (revealKey === 0 || Math.random() < 0.45) {
+        setParticles(createParticles(Date.now()));
+      }
       return;
     }
 
     const next = engine.nextResponse();
     if (!next.currentResponse) return;
 
-    setRevealedResponse(next.currentResponse);
+    setAnniversaryHeadline(null);
+    setRevealedText(next.currentResponse.text);
     setRevealKey((k) => k + 1);
 
     if (shouldTriggerCuteEffect(next.currentResponse.text)) {
@@ -49,9 +70,7 @@ export function EmergencyButton() {
 
     const spawned = stickerEngine.maybeTriggerForClick(next.totalClicks);
     if (spawned.length > 0) {
-      setActiveStickers((prev) =>
-        [...prev, ...spawned].slice(-MAX_ACTIVE_STICKERS),
-      );
+      setActiveStickers((prev) => [...prev, ...spawned].slice(-MAX_ACTIVE_STICKERS));
     }
   };
 
@@ -60,17 +79,13 @@ export function EmergencyButton() {
   }, []);
 
   const handleStickerExpire = useCallback((instanceId: number) => {
-    setActiveStickers((prev) =>
-      prev.filter((s) => s.instanceId !== instanceId),
-    );
+    setActiveStickers((prev) => prev.filter((s) => s.instanceId !== instanceId));
   }, []);
 
   const handleStickerBroken = useCallback(
     (instanceId: number, stickerId: string) => {
       stickerEngine.markBroken(stickerId);
-      setActiveStickers((prev) =>
-        prev.filter((s) => s.instanceId !== instanceId),
-      );
+      setActiveStickers((prev) => prev.filter((s) => s.instanceId !== instanceId));
     },
     [stickerEngine],
   );
@@ -94,21 +109,24 @@ export function EmergencyButton() {
           type="button"
           className="press-me-button"
           onClick={handlePress}
-          disabled={responses.length === 0}
+          disabled={responses.length === 0 && anniversaryMessages.length === 0}
         >
           PRESS ME
         </button>
 
-        {revealedResponse && (
-          <div key={revealKey} className="revealed-response" aria-live="polite">
-            <p className="revealed-text">{revealedResponse.text}</p>
+        {revealedText && (
+          <div
+            key={revealKey}
+            className={`revealed-response ${anniversaryHeadline ? 'is-anniversary' : ''}`}
+            aria-live="polite"
+          >
+            {anniversaryHeadline && (
+              <p className="anniversary-monthly-headline">{anniversaryHeadline} ❤️</p>
+            )}
+            <p className="revealed-text">{revealedText}</p>
           </div>
         )}
       </div>
-
-      {showAnniversary && (
-        <AnniversaryReveal onClose={() => setShowAnniversary(false)} />
-      )}
     </main>
   );
 }

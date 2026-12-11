@@ -1,6 +1,6 @@
 /**
  * Relationship start date used to compute elapsed monthly anniversaries.
- * 2026-05-11 -> 2026-12-11 = 7 months of us.
+ * 2026-05-11 -> 2026-12-11 = 7 months of us (Sequence #1).
  */
 export const ANNIVERSARY_START_DATE = {
   year: 2026,
@@ -8,12 +8,24 @@ export const ANNIVERSARY_START_DATE = {
   day: 11,
 } as const;
 
+/**
+ * Elapsed months corresponding to Letter #1 in the monthly sequence.
+ * 7 months -> Letter 1, 8 months -> Letter 2, ..., 106 months -> Letter 100.
+ */
+export const FIRST_LETTER_MONTH = 7;
+
 export const ANNIVERSARY_TIMEZONE = 'Asia/Kolkata';
 
 export interface CalendarDateParts {
   year: number;
   month: number;
   day: number;
+}
+
+export interface AnniversaryLetter {
+  id: string;
+  sequenceNumber: number;
+  text: string;
 }
 
 /**
@@ -48,23 +60,6 @@ export function getKolkataDateParts(now: Date = new Date()): CalendarDateParts |
 }
 
 /**
- * Returns true on the 11th of every month in Asia/Kolkata timezone
- * (on or after the configured relationship start date).
- * Safely falls back to false on any date detection failure.
- */
-export function isAnniversaryToday(now: Date = new Date()): boolean {
-  const parts = getKolkataDateParts(now);
-  if (!parts) return false;
-  if (parts.day !== ANNIVERSARY_START_DATE.day) return false;
-
-  const elapsed =
-    (parts.year - ANNIVERSARY_START_DATE.year) * 12 +
-    (parts.month - ANNIVERSARY_START_DATE.month);
-
-  return elapsed >= 0;
-}
-
-/**
  * Calculates elapsed calendar months since ANNIVERSARY_START_DATE.
  */
 export function getElapsedMonths(now: Date = new Date()): number {
@@ -79,6 +74,31 @@ export function getElapsedMonths(now: Date = new Date()): number {
 }
 
 /**
+ * Returns the 1-indexed predetermined sequence number for the current 11th,
+ * or null if today is not the 11th or is before FIRST_LETTER_MONTH.
+ */
+export function getAnniversarySequenceNumber(now: Date = new Date()): number | null {
+  const parts = getKolkataDateParts(now);
+  if (!parts || parts.day !== ANNIVERSARY_START_DATE.day) return null;
+
+  const elapsed =
+    (parts.year - ANNIVERSARY_START_DATE.year) * 12 +
+    (parts.month - ANNIVERSARY_START_DATE.month);
+
+  const seq = elapsed - FIRST_LETTER_MONTH + 1;
+  return seq >= 1 ? seq : null;
+}
+
+/**
+ * Returns true on the 11th of every month in Asia/Kolkata timezone
+ * (when a valid predetermined letter exists for that month, or on any 11th >= FIRST_LETTER_MONTH).
+ * Safely falls back to false on any date detection failure.
+ */
+export function isAnniversaryToday(now: Date = new Date()): boolean {
+  return getAnniversarySequenceNumber(now) !== null;
+}
+
+/**
  * Builds the dynamic monthly anniversary headline (e.g., "7 months of us").
  */
 export function getAnniversaryHeadline(now: Date = new Date()): string {
@@ -88,13 +108,24 @@ export function getAnniversaryHeadline(now: Date = new Date()): string {
 }
 
 /**
- * Returns a unique cycle key for the current monthly anniversary (e.g., "2026-12-11"),
- * used to reset the 100-message shuffle bag when a new month's 11th begins.
+ * Deterministically selects the single predetermined letter for today's 11th.
+ * Returns null outside the 11th or once all letters in the library have been exhausted,
+ * allowing graceful fallback to normal quote mode.
  */
-export function getAnniversaryCycleKey(now: Date = new Date()): string {
-  const parts = getKolkataDateParts(now);
-  if (!parts) return 'fallback';
-  const mm = String(parts.month).padStart(2, '0');
-  const dd = String(parts.day).padStart(2, '0');
-  return `${parts.year}-${mm}-${dd}`;
+export function getMonthlyAnniversaryLetter(
+  letters: readonly AnniversaryLetter[],
+  now: Date = new Date(),
+): { headline: string; letter: AnniversaryLetter } | null {
+  const seq = getAnniversarySequenceNumber(now);
+  if (seq === null) return null;
+
+  const letter = letters.find((item) => item.sequenceNumber === seq);
+  if (!letter || !letter.text || letter.text.trim().length === 0) {
+    return null;
+  }
+
+  return {
+    headline: getAnniversaryHeadline(now),
+    letter,
+  };
 }

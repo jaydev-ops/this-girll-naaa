@@ -1,20 +1,16 @@
-import { useCallback, useMemo, useState } from 'react';
-import anniversaryMessagesData from '../data/anniversary-messages.json';
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import anniversaryLettersData from '../data/anniversary-messages.json';
 import responsesData from '../data/responses.json';
 import stickersData from '../data/stickers.json';
 import {
-  getAnniversaryCycleKey,
-  getAnniversaryHeadline,
-  isAnniversaryToday,
+  getMonthlyAnniversaryLetter,
+  type AnniversaryLetter,
 } from '../engine/anniversary';
-import {
-  createAnniversaryEngine,
-  type AnniversaryMessage,
-} from '../engine/anniversaryEngine';
 import { createResponseEngine } from '../engine/responseEngine';
 import { MAX_ACTIVE_STICKERS, createStickerEngine } from '../engine/stickerEngine';
 import type { ResponseItem } from '../types/response';
 import type { ActiveSticker, StickerItem } from '../types/sticker';
+import { AnniversaryReveal } from './AnniversaryReveal';
 import {
   FallingParticles,
   createParticles,
@@ -25,42 +21,45 @@ import { StickerLayer } from './StickerLayer';
 
 const responses = responsesData as ResponseItem[];
 const stickers = stickersData as StickerItem[];
-const anniversaryMessages = anniversaryMessagesData as AnniversaryMessage[];
+const anniversaryLetters = anniversaryLettersData as AnniversaryLetter[];
 
 export function EmergencyButton() {
   const engine = useMemo(() => createResponseEngine(responses), []);
   const stickerEngine = useMemo(() => createStickerEngine(stickers), []);
-  const anniversaryEngine = useMemo(
-    () => createAnniversaryEngine(anniversaryMessages, getAnniversaryCycleKey()),
-    [],
-  );
 
-  const [revealedText, setRevealedText] = useState<string | null>(null);
-  const [anniversaryHeadline, setAnniversaryHeadline] = useState<string | null>(null);
+  const [revealedResponse, setRevealedResponse] = useState<ResponseItem | null>(null);
   const [revealKey, setRevealKey] = useState(0);
   const [particles, setParticles] = useState<ParticleItem[]>([]);
   const [activeStickers, setActiveStickers] = useState<ActiveSticker[]>([]);
+  const [activeAnniversary, setActiveAnniversary] = useState<{
+    headline: string;
+    letter: AnniversaryLetter;
+  } | null>(null);
+
+  // Automatically restore normal mode if the page stays open across midnight from 11th -> 12th
+  useEffect(() => {
+    if (!activeAnniversary) return;
+
+    const interval = window.setInterval(() => {
+      if (!getMonthlyAnniversaryLetter(anniversaryLetters)) {
+        setActiveAnniversary(null);
+      }
+    }, 30_000);
+
+    return () => window.clearInterval(interval);
+  }, [activeAnniversary]);
 
   const handlePress = () => {
-    if (isAnniversaryToday() && anniversaryMessages.length > 0) {
-      const next = anniversaryEngine.nextMessage();
-      if (!next.currentMessage) return;
-
-      setAnniversaryHeadline(getAnniversaryHeadline());
-      setRevealedText(next.currentMessage.text);
-      setRevealKey((k) => k + 1);
-
-      if (revealKey === 0 || Math.random() < 0.45) {
-        setParticles(createParticles(Date.now()));
-      }
+    const monthly = getMonthlyAnniversaryLetter(anniversaryLetters);
+    if (monthly) {
+      setActiveAnniversary(monthly);
       return;
     }
 
     const next = engine.nextResponse();
     if (!next.currentResponse) return;
 
-    setAnniversaryHeadline(null);
-    setRevealedText(next.currentResponse.text);
+    setRevealedResponse(next.currentResponse);
     setRevealKey((k) => k + 1);
 
     if (shouldTriggerCuteEffect(next.currentResponse.text)) {
@@ -109,24 +108,25 @@ export function EmergencyButton() {
           type="button"
           className="press-me-button"
           onClick={handlePress}
-          disabled={responses.length === 0 && anniversaryMessages.length === 0}
+          disabled={responses.length === 0 && anniversaryLetters.length === 0}
         >
           PRESS ME
         </button>
 
-        {revealedText && (
-          <div
-            key={revealKey}
-            className={`revealed-response ${anniversaryHeadline ? 'is-anniversary' : ''}`}
-            aria-live="polite"
-          >
-            {anniversaryHeadline && (
-              <p className="anniversary-monthly-headline">{anniversaryHeadline} ❤️</p>
-            )}
-            <p className="revealed-text">{revealedText}</p>
+        {revealedResponse && (
+          <div key={revealKey} className="revealed-response" aria-live="polite">
+            <p className="revealed-text">{revealedResponse.text}</p>
           </div>
         )}
       </div>
+
+      {activeAnniversary && (
+        <AnniversaryReveal
+          headline={activeAnniversary.headline}
+          letterText={activeAnniversary.letter.text}
+          onClose={() => setActiveAnniversary(null)}
+        />
+      )}
     </main>
   );
 }

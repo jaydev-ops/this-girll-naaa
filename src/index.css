@@ -361,7 +361,6 @@ body,
   }
 }
 
-
 /* Anniversary One-Day Curtain Reveal */
 .anniversary-stage {
   position: fixed;
@@ -377,7 +376,12 @@ body,
 .anniversary-backdrop {
   position: fixed;
   inset: 0;
-  background: radial-gradient(circle at 50% 34%, #fff8f6 0%, #f7e6e1 55%, #eed4cc 100%);
+  background: radial-gradient(
+    circle at 50% 34%,
+    #fff8f6 0%,
+    #f7e6e1 55%,
+    #eed4cc 100%
+  );
   z-index: 40;
 }
 
@@ -472,7 +476,7 @@ body,
 
 .anniversary-headline {
   margin: 0;
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-style: italic;
   font-weight: 600;
   font-size: clamp(1.5rem, 5.5vw, 2.2rem);
@@ -497,7 +501,7 @@ body,
 
 .anniversary-letter-text {
   margin: 0;
-  font-family: 'Bradley Hand', 'Segoe Print', Georgia, 'Times New Roman', serif;
+  font-family: "Bradley Hand", "Segoe Print", Georgia, "Times New Roman", serif;
   font-size: clamp(1rem, 3.6vw, 1.1rem);
   line-height: 1.75;
   color: #2f1b1e;
@@ -521,7 +525,9 @@ body,
   padding: 0.5rem 1.1rem;
   border-radius: 999px;
   cursor: pointer;
-  transition: background-color 0.15s ease, transform 0.12s ease;
+  transition:
+    background-color 0.15s ease,
+    transform 0.12s ease;
 }
 
 .anniversary-btn:hover {
@@ -543,51 +549,5 @@ body,
   .curtain-valance,
   .anniversary-content {
     transition-duration: 0.01ms;
-  }
-}
-
-
-/* Recurring Monthly Anniversary Reveal */
-.revealed-response.is-anniversary {
-  background: #fffcf8;
-  border: 1px solid rgba(127, 29, 43, 0.14);
-  border-radius: 16px;
-  padding: clamp(1rem, 3.8vw, 1.5rem);
-  box-shadow:
-    0 14px 32px rgba(105, 32, 42, 0.09),
-    0 3px 10px rgba(105, 32, 42, 0.05);
-  animation: anniversaryReveal 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.anniversary-monthly-headline {
-  margin: 0 0 0.7rem;
-  font-family: Georgia, 'Times New Roman', serif;
-  font-style: italic;
-  font-weight: 600;
-  font-size: clamp(1.15rem, 4.4vw, 1.45rem);
-  color: #7f1d2b;
-  letter-spacing: 0.01em;
-}
-
-.revealed-response.is-anniversary .revealed-text {
-  font-family: 'Bradley Hand', 'Segoe Print', Georgia, 'Times New Roman', serif;
-  color: #2f1b1e;
-  line-height: 1.72;
-}
-
-@keyframes anniversaryReveal {
-  from {
-    opacity: 0;
-    transform: translateY(10px) scale(0.98);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .revealed-response.is-anniversary {
-    animation-duration: 0.01ms;
   }
 }

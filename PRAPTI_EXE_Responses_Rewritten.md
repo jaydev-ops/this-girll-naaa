@@ -1,9 +1,9 @@
 # PRAPTI.EXE — Response Library (Natural Hinglish Rewrite)
 
 **Voice:** Jayesh (Natural Hinglish WhatsApp texting style — Roman Hindi + English mixed organically)
-**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R0950`)
+**Ordering:** Ascending response ID (`R0001`–`R0071`, `R0101`–`R0451`, `R0453`–`R1018`)
 **Excluded:** `R0072` (incomplete in source), `R0073`–`R0100` & `R0452` (not present in source)
-**Total Valid Responses:** 920
+**Total Valid Responses:** 988
 
 ### R0001
 
@@ -3746,3 +3746,351 @@ u are genuinely one of the funniest combinations of sweetness, sarcasm and compl
 ### R0950
 
 anyway, stay exactly this weird. the world has enough normal people already. ❤️
+
+### R0951
+
+I have a very important question. agar tomato fruit hai toh ketchup smoothie kyun nhi hai?
+
+### R0952
+
+tumhare liye ek challenge hai: 10 seconds tak bina cute bane rehna. impossible, I know.
+
+### R0953
+
+bro imagine being a potato. no responsibilities, bas grow kro and get turned into fries.
+
+### R0954
+
+I just realised pigeons walk like they have an appointment with someone important.
+
+### R0955
+
+u ever think ki fish ko pata bhi hota hai ki woh wet hain? life is full of questions.
+
+### R0956
+
+breaking news: local boy has been found arguing with his own thoughts. both sides refuse to surrender.
+
+### R0957
+
+imagine a mosquito biting u and then telling its friends ki dinner was amazing 😭
+
+### R0958
+
+tum agar ek vegetable hoti toh definitely a potato. versatile, cute and somehow involved in everything.
+
+### R0959
+
+I need to know why socks disappear in the washing machine. is there a secret sock dimension?
+
+### R0960
+
+what if mirrors are just recording devices and they're waiting for the perfect moment to expose us?
+
+### R0961
+
+u know wht, if we were both cats, I'd still somehow get blamed for knocking things off the table.
+
+### R0962
+
+I think my last two brain cells are having a disagreement and neither is qualified to win.
+
+### R0963
+
+imagine aliens visiting Earth, seeing our search history and immediately deciding to go home.
+
+### R0964
+
+tum mujhe roast krti ho but honestly I'd give u a 10/10. biased judging committee.
+
+### R0965
+
+if clouds are made of water, why don't they just fall down? someone explain the sky.
+
+### R0966
+
+I have officially decided that Monday should be optional. who's with me?
+
+### R0967
+
+imagine being a spoon. tumhara entire life revolves around helping people eat and getting lost in drawers.
+
+### R0968
+
+u ever look at a ceiling fan and think, bro has been spinning for years and still hasn't reached anywhere?
+
+### R0969
+
+my brain has a search history that would concern even Google.
+
+### R0970
+
+tum aur main as two NPCs would be hilarious. same dialogue, different levels of stupidity.
+
+### R0971
+
+I want to be a house cat. sleep 16 hours, judge everyone and demand food without explanation.
+
+### R0972
+
+if a tomato is technically a fruit, does that mean ketchup is a beverage? asking for science.
+
+### R0973
+
+u could probably start a conversation with a wall and somehow the wall would end up laughing.
+
+### R0974
+
+I just sneezed and forgot wht I was doing. system reboot successful.
+
+### R0975
+
+imagine if our phones had a screen time report for how often we think about completely useless things.
+
+### R0976
+
+tumhari wajah se mera brain sometimes behaves like a browser with 46 tabs open and music playing somewhere.
+
+### R0977
+
+I think ducks are suspicious. they walk around like they know something we don't.
+
+### R0978
+
+if we ever get lost in a supermarket, I'm following u. at least we'll be confused together.
+
+### R0979
+
+bro why is the word "queue" just the letter Q with four silent bodyguards?
+
+### R0980
+
+u are lucky I'm cute because my jokes clearly need financial support.
+
+### R0981
+
+imagine a fish seeing a submarine and thinking, "bro that's a very weird fish."
+
+### R0982
+
+I have decided that every time life gets confusing, I'll just pretend it's a side quest.
+
+### R0983
+
+tum agar alien hoti toh bhi I'd probably be like "acha ji, dinner kiya?"
+
+### R0984
+
+what if our brains are just potatoes with Wi-Fi? honestly explains a lot.
+
+### R0985
+
+I need a button that lets me pause time but only when I'm trying to remember why I entered a room.
+
+### R0986
+
+u know wht's funny? humans invented alarms and then collectively decided to hate them.
+
+### R0987
+
+imagine explaining memes to someone from the 1800s. they'd probably lock us up.
+
+### R0988
+
+tum aur main in a zombie apocalypse: zombies ko bhi humari bakchodi se headache ho jaayega.
+
+### R0989
+
+I think spoons are just tiny shovels for food. can't unsee it now.
+
+### R0990
+
+why do we say "sleep like a baby" when babies literally wake up every 2 hours? terrible marketing.
+
+### R0991
+
+u ever wonder if ants think we're just extremely large and irresponsible ants?
+
+### R0992
+
+I have no evidence, but I'm convinced that one day my charger will disappear and reappear in another universe.
+
+### R0993
+
+tumhare saath normal conversation karna is like opening a random Wikipedia page. pata nhi kaha pahuchenge.
+
+### R0994
+
+if life gives u lemons, ask for a receipt. maybe u can exchange them for brownies.
+
+### R0995
+
+I just want to know who decided that a hot dog is a sandwich. this debate needs international attention.
+
+### R0996
+
+imagine if animals had WhatsApp groups. cats would definitely leave everyone on read.
+
+### R0997
+
+tum mujhe kabhi kabhi itna confuse krti ho ki even my calculator would say "figure it out yourself."
+
+### R0998
+
+I think we're both proof that the universe has a sense of humour and questionable quality control.
+
+### R0999
+
+if nonsense was a language, we'd be fluent, certified and probably teaching advanced classes.
+
+### R1000
+
+ek baat toh seekh li maine ki har nickname bas ek hi special insaan ke liye hona chahiye meanie wala chapter band ho gaya par ab jo bhi names tere liye h woh sirf aur sirf tere h koi sharing nhi chalti 😭
+
+### R1001
+
+complaint aayi thi ki main bht bada bully hu fir madam ne khud hi bol diya bully idc my toh ab isme main kya bolu case wahin khatam ho gaya
+
+### R1002
+
+jab main nickname chhod ke seedha prapti bolu na toh samajh jaana scene serious h gussa nhi hu bas chahta hu madam thoda dhyaan se sun le 😭
+
+### R1003
+
+tu 2 min ruk maggiee banane de bolke gayi thi aur paani abhi tak boil nhi hua yrr thora yaha bhi pleaseree imaginary plate leke ready baitha hu
+
+### R1004
+
+canteen me jab maine tujhe apne haath se maggi khilayi thi na woh memory aaj bhi rent free ghoom rhi h dimaag me repeat episode kab krna h babyyy
+
+### R1005
+
+teri freshly washed hair wali photos dekhke kasam se i wishhh i coulddd smelll photos yrr itni achi khushboo hoti h ki phone screen bhi useless lagti h 😭
+
+### R1006
+
+ujash ke time tune haath pakad ke puppy eyes se bola tha mko beech me tokna mat aur main wahi pe pighal ke chup chap baith gaya zero resistance
+
+### R1007
+
+ujash me log mujhe awaaz de rhe the aur main pura time tujhse baat krne me khoya hua tha prapti ne sahi pakda tha full real life se disconnect ho gaya tha main
+
+### R1008
+
+apni first outing itni smooth ja rhi thi dono nervous bhi the kyuki tune bulaya tha fir station tak achanak woh unexpected third wheel cameo aa gaya iconic memory fr 😭
+
+### R1009
+
+official scoreboard dekh lo ek baar i love u pehle bola hug pehle kiya aur date ke liye pucha bhi pehle madam ne first move championship bina competition jeet li h
+
+### R1010
+
+chocolate heaven wale din auto me jab tu mera arm pakad ke baithi thi na kasam se itni cute lag rhi thi ki aaj tak woh scene dimaag me fresh h
+
+### R1011
+
+agar kabhi dimaag thoda heavy ya anxious lage na toh bas woh chhota sa pouch khol lena usme tere liye bht saari sweet chits rakhi h jab mann kre tab padh lena babyyy ❤️
+
+### R1012
+
+jab bhi sab kuch thoda loud lagne lage na toh ek handwritten chit nikaal ke padh lena chhoti si yaad dilaane ke liye ki tu akeli nhi h aur tujhe bht pyaar milta h
+
+### R1013
+
+arre tu bolti h itna sweet act kyu kr rha h actingg nhi h yrr main hu hi naturally sweet bas sabko prove nhi krta sirf tujhe dikhta h
+
+### R1014
+
+sleepy voice oily hair aur woh oversized homeless fits wale version me bhi tu itni cute lagti h ki mujhe sach me koi glow up ki zaroorat hi nhi lagti fr
+
+### R1015
+
+station se tortoise speed pe chalne ka medal sirf sleepyhead ko milna chahiye tera eta dekhke toh gadiyaan bhi thoda aaram krne lagti h 😭
+
+### R1016
+
+jab tune mujhe apna favourite ace in the whole deck aur lobster bola tha na kasam se uss din se dil pe likha hua h woh sabse pyaara combo h humara ❤️
+
+### R1017
+
+abhi bas ek cozy cozy wala hug chahiye yrr pata nhi kyu par lagta h sab kuch uss ek hug se hi bilkul theek ho jayega
+
+### R1018
+
+agar kabhi chat me upar scroll krke pehla confession mil jaaye na toh dono ek saath blush krne lagte h wahi se toh pura plot twist shuru hua tha humara
+
+### R1000
+
+ek baat toh seekh li maine ki har nickname bas ek hi special insaan ke liye hona chahiye meanie wala chapter band ho gaya par ab jo bhi names tere liye h woh sirf aur sirf tere h koi sharing nhi chalti 😭
+
+### R1001
+
+complaint aayi thi ki main bht bada bully hu fir madam ne khud hi bol diya bully idc my toh ab isme main kya bolu case wahin khatam ho gaya
+
+### R1002
+
+jab main nickname chhod ke seedha prapti bolu na toh samajh jaana scene serious h gussa nhi hu bas chahta hu madam thoda dhyaan se sun le 😭
+
+### R1003
+
+tu 2 min ruk maggiee banane de bolke gayi thi aur paani abhi tak boil nhi hua yrr thora yaha bhi pleaseree imaginary plate leke ready baitha hu
+
+### R1004
+
+canteen me jab maine tujhe apne haath se maggi khilayi thi na woh memory aaj bhi rent free ghoom rhi h dimaag me repeat episode kab krna h babyyy
+
+### R1005
+
+teri freshly washed hair wali photos dekhke kasam se i wishhh i coulddd smelll photos yrr itni achi khushboo hoti h ki phone screen bhi useless lagti h 😭
+
+### R1006
+
+ujash ke time tune haath pakad ke puppy eyes se bola tha mko beech me tokna mat aur main wahi pe pighal ke chup chap baith gaya zero resistance
+
+### R1007
+
+ujash me log mujhe awaaz de rhe the aur main pura time tujhse baat krne me khoya hua tha prapti ne sahi pakda tha full real life se disconnect ho gaya tha main
+
+### R1008
+
+apni first outing itni smooth ja rhi thi dono nervous bhi the kyuki tune bulaya tha fir station tak achanak woh unexpected third wheel cameo aa gaya iconic memory fr 😭
+
+### R1009
+
+official scoreboard dekh lo ek baar i love u pehle bola hug pehle kiya aur date ke liye pucha bhi pehle madam ne first move championship bina competition jeet li h
+
+### R1010
+
+chocolate heaven wale din auto me jab tu mera arm pakad ke baithi thi na kasam se itni cute lag rhi thi ki aaj tak woh scene dimaag me fresh h
+
+### R1011
+
+agar kabhi dimaag thoda heavy ya anxious lage na toh bas woh chhota sa pouch khol lena usme tere liye bht saari sweet chits rakhi h jab mann kre tab padh lena babyyy ❤️
+
+### R1012
+
+jab bhi sab kuch thoda loud lagne lage na toh ek handwritten chit nikaal ke padh lena chhoti si yaad dilaane ke liye ki tu akeli nhi h aur tujhe bht pyaar milta h
+
+### R1013
+
+arre tu bolti h itna sweet act kyu kr rha h actingg nhi h yrr main hu hi naturally sweet bas sabko prove nhi krta sirf tujhe dikhta h
+
+### R1014
+
+sleepy voice oily hair aur woh oversized homeless fits wale version me bhi tu itni cute lagti h ki mujhe sach me koi glow up ki zaroorat hi nhi lagti fr
+
+### R1015
+
+station se tortoise speed pe chalne ka medal sirf sleepyhead ko milna chahiye tera eta dekhke toh gadiyaan bhi thoda aaram krne lagti h 😭
+
+### R1016
+
+jab tune mujhe apna favourite ace in the whole deck aur lobster bola tha na kasam se uss din se dil pe likha hua h woh sabse pyaara combo h humara ❤️
+
+### R1017
+
+abhi bas ek cozy cozy wala hug chahiye yrr pata nhi kyu par lagta h sab kuch uss ek hug se hi bilkul theek ho jayega
+
+### R1018
+
+agar kabhi chat me upar scroll krke pehla confession mil jaaye na toh dono ek saath blush krne lagte h wahi se toh pura plot twist shuru hua tha humara
